@@ -1,0 +1,2100 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>Privacy Policy — Foldex</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0b1117;
+      --card: #121b24;
+      --border: #223242;
+      --text: #eaf1f7;
+      --muted: #9eb0c2;
+      --accent: #38bdf8;
+      --code-bg: #182532;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f7fa;
+        --card: #ffffff;
+        --border: #d5e0ea;
+        --text: #102030;
+        --muted: #4b6075;
+        --accent: #0284c7;
+        --code-bg: #eef4f9;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 0.2px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--code-bg);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .lang-picker {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    select {
+      background: var(--code-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 0.92rem;
+      max-width: 100%;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.55rem;
+      line-height: 1.3;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .meta a, a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .meta a:hover, a:hover { text-decoration: underline; }
+    main section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+      color: var(--accent);
+    }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-inline-start: 22px;
+    }
+    li { margin-bottom: 6px; }
+    .ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--code-bg);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding-top: 10px;
+    }
+    @media print {
+      body { background: #fff; color: #000; }
+      header, main section { border-color: #ccc; background: #fff; break-inside: avoid; }
+      .lang-picker { display: none; }
+      h2, a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="topbar">
+        <div class="brand">
+          <span>Foldex</span>
+          <span class="badge" id="pkgBadge">motlak.foldex</span>
+        </div>
+        <label class="lang-picker" for="langSelect">
+          <span id="langLabel">Language</span>
+          <select id="langSelect" aria-label="Language">
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+            <option value="de">Deutsch</option>
+            <option value="es">Español</option>
+            <option value="fa">فارسی</option>
+            <option value="fr">Français</option>
+            <option value="hi">हिन्दी</option>
+            <option value="id">Bahasa Indonesia</option>
+            <option value="it">Italiano</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="nl">Nederlands</option>
+            <option value="pl">Polski</option>
+            <option value="pt-BR">Português (Brasil)</option>
+            <option value="ru">Русский</option>
+            <option value="tr">Türkçe</option>
+            <option value="uk">Українська</option>
+            <option value="ur">اردو</option>
+            <option value="zh-CN">简体中文</option>
+          </select>
+        </label>
+      </div>
+      <h1 id="pageTitle"></h1>
+      <div class="meta">
+        <span id="metaDate"></span>
+        <span id="metaDev"></span>
+        <span id="metaContact"></span>
+      </div>
+    </header>
+    <main id="content"></main>
+    <footer id="footer"></footer>
+  </div>
+
+  <script>
+    (function () {
+      const EMAIL = "motlak93397@gmail.com";
+      const DEV = "motlak";
+      const PKG = "motlak.foldex";
+
+      const POLICIES = {
+        en: {
+          dir: "ltr",
+          langLabel: "Language",
+          title: "Privacy Policy for Foldex",
+          effective: "Effective Date: December 29, 2026",
+          devLabel: "Developer: motlak",
+          contactLabel: "Contact:",
+          footer: "Foldex — Offline-First File Manager & Document Toolkit",
+          sections: [
+            {
+              h: "1. Overview",
+              p: [
+                "Foldex (package: motlak.foldex) is an offline-first file manager, media browser, and document toolkit developed by motlak. Your files, documents, notes, vault contents, settings, and diagnostic logs stay locally on your device. Foldex shows no ads, bundles no third-party advertising, analytics, Firebase, or automatic crash-reporting SDKs, requires no account, and does not collect, sell, or rent personal data."
+              ]
+            },
+            {
+              h: "2. Offline-First Architecture & Optional Network Use",
+              p: [
+                "Foldex keeps its Master Offline Kill-Switch enabled by default, blocking network modules on fresh install. All 7 optional network switches (Web Console, LAN Radar, SMB/SFTP/WebDAV, Downloader, Cast/DLNA, LAN Scanner, and Delta Sync) remain off until you turn them on."
+              ],
+              li: [
+                "Local Phone-to-Phone Transfer (Wi-Fi / Bluetooth / QR): Runs only inside a session you start manually, uses one-time AES-256-GCM encrypted framing, and closes when finished, canceled, or exited.",
+                "External Connections: When you manually connect to a server, download from a URL you provide, open Google Play, or share a file/email to another app, data moves directly with that destination under its own privacy terms—not through developer servers.",
+                "Sandboxed HTML Preview: Built-in WebView previews disable file/content access and block external network requests."
+              ]
+            },
+            {
+              h: "3. Local Processing & Encryption",
+              p: [
+                "Core operations—browsing, thumbnails, compression, document viewing/editing, metadata inspection, duplicate scans, encrypted vaults (.cfvault), and encrypted settings backups (.fdxbak)—run locally on your device."
+              ],
+              li: [
+                "Database: Encrypted Room database (foldex_secure.db) protected by SQLCipher 4.22.0 with a 256-bit key wrapped by Android Keystore.",
+                "Portable Vaults & Backups: .cfvault and .fdxbak use Argon2id key derivation and AES-256-GCM encryption. Keys stay solely under your control, so the developer cannot recover lost passwords or keys.",
+                "No OCR / No On-Demand Downloads: Foldex does not bundle or download ML Kit, Tesseract, OCR models, or dynamic runtime modules."
+              ]
+            },
+            {
+              h: "4. App Permissions & Purpose",
+              li: [
+                "Storage (READ_EXTERNAL_STORAGE up to Android 12; WRITE_EXTERNAL_STORAGE up to Android 10): Browse, organize, copy, move, preview, edit, and back up files you choose on internal storage, SD cards, or USB-OTG drives.",
+                "Edition Difference: The Google Play edition (1.1.0-play) does NOT declare MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES, or QUERY_ALL_PACKAGES. Only the standalone Direct Full edition (1.1.0-direct) declares them for direct all-files access and user-initiated APK/.apks inspection, backup, and installation.",
+                "Camera (optional): Used only for document camera capture or live QR barcode pairing. Frames are processed locally via pure-Java ZXing and are not uploaded.",
+                "Bluetooth & Local Wi-Fi (optional): Used only during user-initiated phone-to-phone transfer. On Android 12+, BLUETOOTH_SCAN declares neverForLocation and is not used for physical location. Legacy BLUETOOTH/BLUETOOTH_ADMIN apply only up to Android 11 (maxSdkVersion 30).",
+                "Contacts — Read/Write (optional): Requested only if you select Contacts in transfer or merge a local .vcf file. Manual .vcf export/import works without Contacts permission.",
+                "Biometrics (USE_BIOMETRIC): Optional App Lock through Android BiometricPrompt; Foldex never reads or stores biometric templates.",
+                "Notifications & Boot (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Optional local offline receipt/warranty reminders.",
+                "Wake Lock & Foreground Service (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Keeps active large transfers, archive jobs, or optional charging-only trash maintenance from interruption.",
+                "Network State & Multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Connectivity checks (e.g., cellular warnings), local LAN IP display, and optional SSDP/network features gated by the Offline Kill-Switch."
+              ],
+              p: [
+                "Foldex does not declare SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE, or RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Local Diagnostics & Crash Logs",
+              p: [
+                "Crash and diagnostic logs are stored strictly in private local storage (filesDir/diagnostics/foldex_diag.jsonl, capped at 5 MB / 500 entries) and are never uploaded automatically. You may view, copy, export, or delete them anytime. Before manual sharing, the app masks sensitive fields (passwords, PINs, tokens, secrets, auth headers, and vault paths). Review any report before sharing it manually."
+              ]
+            },
+            {
+              h: "6. Temporary Caches & Deletion",
+              p: [
+                "Temporary caches (thumbnails, scanner captures, APK icon extraction deleted after reading, and temporary share/contact staging files) remain inside the private cache directory. You can delete items inside the app, clear diagnostic logs, or erase all app-private data via Android Clear Storage or uninstalling Foldex."
+              ]
+            },
+            {
+              h: "7. Open-Source Libraries",
+              p: [
+                "Foldex uses local open-source runtime libraries with no ad or tracking SDKs: Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle, and SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Children's Privacy",
+              p: [
+                "Foldex is a general-purpose utility app and does not knowingly collect personal information from children."
+              ]
+            },
+            {
+              h: "9. Changes to This Policy",
+              p: [
+                "If app features or data practices change in future updates, this page and its effective date will be updated and linked from the app's About section."
+              ]
+            },
+            {
+              h: "10. Contact",
+              p: [
+                "For privacy questions, contact motlak at motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        ar: {
+          dir: "rtl",
+          langLabel: "اللغة",
+          title: "سياسة الخصوصية لتطبيق Foldex",
+          effective: "تاريخ السريان: 29 ديسمبر 2026",
+          devLabel: "المطوّر: motlak",
+          contactLabel: "للتواصل:",
+          footer: "Foldex — مدير ملفات وأدوات مستندات محلي دون إنترنت",
+          sections: [
+            {
+              h: "1. نظرة عامة",
+              p: [
+                "تطبيق Foldex (معرّف الحزمة: motlak.foldex) هو مدير ملفات ومتصفّح وسائط ومجموعة أدوات مستندات يعمل محلياً دون إنترنت افتراضياً، من تطوير motlak. تبقى ملفاتك ومستنداتك وملاحظاتك ومحتويات الخزنة والإعدادات وسجلات التشخيص داخل جهازك فقط. لا يعرض Foldex إعلانات، ولا يتضمن أي أدوات تتبّع أو تحليلات أو Firebase أو تقارير أعطال تلقائية لطرف ثالث، ولا يتطلب إنشاء حساب، ولا يجمع بيانات شخصية أو يبيعها أو يؤجّرها."
+              ]
+            },
+            {
+              h: "2. مبدأ عدم الاتصال والاستخدام الاختياري للشبكة",
+              p: [
+                "يُبقي التطبيق «وضع عدم الاتصال الشامل» مفعّلاً افتراضياً عند التثبيت الجديد، وتبقى جميع وحدات الشبكة السبع الاختيارية (وحدة الويب، رادار الشبكة المحلية، SMB/SFTP/WebDAV، التنزيل من روابط، البث DLNA، ماسح الشبكة، والمزامنة الفرقية) معطّلة حتى تفعّلها بنفسك."
+              ],
+              li: [
+                "نقل الملفات بين هاتفَين (واي فاي / بلوتوث / QR): يعمل فقط ضمن جلسة يفتحها المستخدم يدوياً، ويستخدم تشفير AES-256-GCM لمرة واحدة لكل جلسة، ويُغلق تلقائياً عند الانتهاء أو الإلغاء أو الخروج.",
+                "الاتصالات الخارجية: عند الاتصال يدوياً بخادم أو التنزيل من رابط أو فتح متجر Google Play أو مشاركة ملف أو بريد إلكتروني، يتم التبادل مباشرةً مع تلك الوجهة وفق سياسة خصوصيتها دون المرور بخوادم المطوّر.",
+                "معاينة HTML المعزولة: يعمل عنصر WebView المدمج دون إنترنت مع تعطيل الوصول للملفات والمحتوى وحظر الطلبات الخارجية."
+              ]
+            },
+            {
+              h: "3. المعالجة المحلية والتشفير",
+              p: [
+                "تُنفَّذ جميع العمليات الأساسية محلياً على جهازك: تصفّح الملفات، المصغّرات، الضغط وفك الأرشيف، عرض وتحرير المستندات، فحص البيانات الوصفية، كشف المكرّرات، الخزنة المشفّرة (.cfvault)، والنسخ الاحتياطي المشفّر للإعدادات (.fdxbak)."
+              ],
+              li: [
+                "قاعدة البيانات: قاعدة Room مشفّرة (foldex_secure.db) عبر SQLCipher 4.22.0 ومفتاح 256-bit محمي بواسطة Android Keystore.",
+                "الخزنة والنسخ المحمولة: تستخدم صيغتا .cfvault و .fdxbak اشتقاق Argon2id وتشفير AES-256-GCM. وبما أن المفاتيح تحت تحكمك وحدك، فلا يستطيع المطوّر استعادة كلمات المرور أو المفاتيح المفقودة.",
+                "دون OCR أو تنزيلات عند الطلب: لا يضمّن التطبيق ولا يحمّل مكتبات ML Kit أو Tesseract أو نماذج OCR أو وحدات ديناميكية."
+              ]
+            },
+            {
+              h: "4. الصلاحيات وسبب استخدامها",
+              li: [
+                "التخزين (READ_EXTERNAL_STORAGE حتى Android 12 و WRITE_EXTERNAL_STORAGE حتى Android 10): تصفّح الملفات وتنظيمها ونسخها ونقلها ومعاينتها وتحريرها ونسخها احتياطياً على الذاكرة الداخلية أو بطاقة SD أو أقراص USB-OTG.",
+                "الفرق بين النسختين: لا تطلب نسخة Google Play (1.1.0-play) صلاحيات MANAGE_EXTERNAL_STORAGE أو REQUEST_INSTALL_PACKAGES أو QUERY_ALL_PACKAGES. تقتصر هذه الصلاحيات على نسخة Direct Full المستقلة (1.1.0-direct) لإدارة الملفات مباشرةً وفحص ونسخ وتثبيت حزم .apk/.apks بطلب المستخدم.",
+                "الكاميرا (اختيارية): فقط لالتقاط المستندات أو ماسح QR الحيّ لربط هاتفَين. تُعالج الإطارات محلياً بمكتبة ZXing النقية ولا تُرفع.",
+                "البلوتوث والواي فاي المحلي (اختيارية): فقط أثناء جلسة نقل بين هاتفَين. على Android 12 فأحدث تحمل BLUETOOTH_SCAN وسم neverForLocation ولا تُستخدم لتحديد الموقع الجغرافي. الصلاحيات القديمة تعمل حتى Android 11 فقط (maxSdkVersion 30).",
+                "جهات الاتصال — قراءة وكتابة (اختيارية): تُطلب فقط عند اختيار الأسماء في النقل أو دمج ملف .vcf محلي. ويمكن دائماً تصدير/استيراد .vcf يدوياً دون منح الصلاحية.",
+                "البصمة (USE_BIOMETRIC): لقفل التطبيق الاختياري عبر BiometricPrompt دون أن يقرأ التطبيق أو يخزّن أي بيانات حيوية.",
+                "الإشعارات والبدء عند التشغيل (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): لتذكيرات الإيصالات والضمانات المحلية الاختيارية.",
+                "منع السكون والخدمة الأمامية (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): لتفادي انقطاع النقل الكبير أو الأرشفة أو صيانة سلة المهملات الاختيارية أثناء الشحن.",
+                "حالة الشبكة والبث المحلي (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): لفحص الاتصال وعرض عنوان IP المحلي ودعم ميزات SSDP/الشبكة الاختيارية الخاضعة لمفتاح عدم الاتصال."
+              ],
+              p: [
+                "لا يطلب Foldex صلاحيات SYSTEM_ALERT_WINDOW أو BIND_VPN_SERVICE أو BIND_ACCESSIBILITY_SERVICE أو RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. سجلات الأعطال والتشخيص المحلية",
+              p: [
+                "تُحفظ سجلات التشخيص والأعطال داخل التخزين الخاص للتطبيق فقط (filesDir/diagnostics/foldex_diag.jsonl بسقف 5 MB / 500 سجل) ولا تُرفع تلقائياً. يمكنك عرضها أو نسخها أو تصديرها أو حذفها في أي وقت. وقبل المشاركة اليدوية يقوم التطبيق بحجب الحقول الحساسة (كلمات المرور، PIN، التوكنات، المفاتيح، ومسارات الخزنة). ويُنصح بمراجعة أي تقرير قبل مشاركته."
+              ]
+            },
+            {
+              h: "6. الملفات المؤقتة وحذف البيانات",
+              p: [
+                "تبقى الملفات المؤقتة (المصغّرات، لقطات الماسح، استخراج الأيقونات الذي يُحذف بعد القراءة، وملفات تجهيز المشاركة) داخل مجلد الكاش الخاص. يمكنك حذف العناصر من داخل التطبيق أو مسح السجلات أو إزالة كل البيانات الخاصة عبر مسح بيانات التطبيق أو إلغاء تثبيته."
+              ]
+            },
+            {
+              h: "7. المكتبات مفتوحة المصدر",
+              p: [
+                "يعتمد Foldex على مكتبات تشغيل محلية مفتوحة المصدر دون إعلانات أو تتبّع: Jetpack Compose، AndroidX، Room، WorkManager، DataStore، ExifInterface، DocumentFile، Navigation Compose، Media3، Kotlin Coroutines & Serialization، Apache Commons Compress، ZXing Core، BouncyCastle، و SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. خصوصية الأطفال",
+              p: [
+                "تطبيق Foldex أداة عامة لإدارة الملفات ولا يجمع عمداً أي بيانات شخصية من الأطفال."
+              ]
+            },
+            {
+              h: "9. التعديلات على هذه السياسة",
+              p: [
+                "في حال تغيّرت الميزات أو طريقة التعامل مع البيانات في تحديث مستقبلي، ستُحدَّث هذه الصفحة مع تاريخ سريان جديد وربطها داخل قسم «حول التطبيق»."
+              ]
+            },
+            {
+              h: "10. التواصل",
+              p: [
+                "لأي استفسار حول الخصوصية، يُرجى التواصل مع motlak عبر البريد motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        de: {
+          dir: "ltr",
+          langLabel: "Sprache",
+          title: "Datenschutzerklärung für Foldex",
+          effective: "Gültig ab: 29. Dezember 2026",
+          devLabel: "Entwickler: motlak",
+          contactLabel: "Kontakt:",
+          footer: "Foldex — Offline-Dateimanager & Dokument-Toolkit",
+          sections: [
+            {
+              h: "1. Überblick",
+              p: [
+                "Foldex (Paket: motlak.foldex) ist ein offline-orientierter Dateimanager, Medienbrowser und Dokument-Toolkit von motlak. Dateien, Dokumente, Notizen, Tresorinhalte, Einstellungen und Diagnoseprotokolle bleiben lokal auf Ihrem Gerät. Foldex zeigt keine Werbung, enthält keine Drittanbieter-Tracker, Analysen, Firebase- oder Absturz-SDKs, erfordert kein Konto und erhebt, verkauft oder vermietet keine personenbezogenen Daten."
+              ]
+            },
+            {
+              h: "2. Offline-Architektur & optionale Netzwerknutzung",
+              p: [
+                "Der globale Offline-Schalter ist standardmäßig aktiv und blockiert Netzwerkmodule nach der Installation. Alle 7 optionalen Netzwerkschalter (Webkonsole, LAN-Radar, SMB/SFTP/WebDAV, Downloader, Cast/DLNA, LAN-Scanner, Delta-Sync) bleiben deaktiviert, bis Sie sie ausdrücklich aktivieren."
+              ],
+              li: [
+                "Lokale Gerät-zu-Gerät-Übertragung (WLAN / Bluetooth / QR): Läuft nur in manuell gestarteten Sitzungen mit einmaliger AES-256-GCM-Verschlüsselung und wird beim Beenden geschlossen.",
+                "Externe Verbindungen: Bei manuellen Serververbindungen, URL-Downloads, Google-Play-Links oder beim Teilen werden Daten direkt unter den Bedingungen des jeweiligen Ziels übertragen — nicht über Server des Entwicklers.",
+                "Isolierte HTML-Vorschau: Der integrierte WebView deaktiviert Datei-/Inhaltszugriff und blockiert externe Netzwerkanfragen."
+              ]
+            },
+            {
+              h: "3. Lokale Verarbeitung & Verschlüsselung",
+              p: [
+                "Alle Kernfunktionen (Durchsuchen, Vorschauen, Komprimierung, Dokumentanzeige/-bearbeitung, Metadaten, Duplikatsuche, .cfvault-Tresore und .fdxbak-Backups) laufen lokal auf dem Gerät."
+              ],
+              li: [
+                "Datenbank: Verschlüsselte Room-Datenbank (foldex_secure.db) mit SQLCipher 4.22.0 und 256-Bit-Schlüssel im Android Keystore.",
+                "Portable Tresore & Backups: .cfvault und .fdxbak nutzen Argon2id und AES-256-GCM. Schlüssel verbleiben allein bei Ihnen; verlorene Passwörter können nicht wiederhergestellt werden.",
+                "Kein OCR / keine Abruf-Downloads: Weder ML Kit noch Tesseract oder OCR-Modelle werden eingebunden oder nachgeladen."
+              ]
+            },
+            {
+              h: "4. Berechtigungen & Zweck",
+              li: [
+                "Speicher (READ_EXTERNAL_STORAGE bis Android 12; WRITE_EXTERNAL_STORAGE bis Android 10): Verwalten und Sichern ausgewählter Dateien auf internem Speicher, SD-Karte oder USB-OTG.",
+                "Editionsunterschied: Die Google-Play-Version (1.1.0-play) nutzt KEIN MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES oder QUERY_ALL_PACKAGES. Nur Direct Full (1.1.0-direct) nutzt diese für Vollzugriff sowie benutzerinitiierte APK/.apks-Prüfung, Sicherung und Installation.",
+                "Kamera (optional): Nur für Dokumentaufnahme oder Live-QR-Kopplung; Verarbeitung lokal mit reinem Java-ZXing ohne Upload.",
+                "Bluetooth & lokales WLAN (optional): Nur für manuelle Übertragungen zwischen zwei Geräten. Ab Android 12 trägt BLUETOOTH_SCAN neverForLocation (keine Standortbestimmung); Altberechtigungen gelten bis Android 11 (maxSdkVersion 30).",
+                "Kontakte (optional): Nur bei Auswahl von Kontakten bei der Übertragung oder beim .vcf-Abgleich; manueller .vcf-Import/Export funktioniert ohne Kontakte-Berechtigung.",
+                "Biometrie (USE_BIOMETRIC): Optionale App-Sperre per BiometricPrompt; Foldex speichert oder liest keine biometrischen Daten.",
+                "Benachrichtigungen & Boot (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Optionale lokale Ablauf-Erinnerungen.",
+                "Wake Lock & Vordergrunddienst (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Verhindert Abbrüche bei großen Übertragungen, Archiven oder optionaler Papierkorb-Wartung beim Laden.",
+                "Netzwerkstatus & Multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Verbindungsprüfung, lokale IP-Anzeige und optionale SSDP/Netzwerkfunktionen hinter dem Offline-Schalter."
+              ],
+              p: [
+                "Foldex nutzt nicht SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE oder RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Lokale Diagnose- & Absturzprotokolle",
+              p: [
+                "Protokolle liegen ausschließlich privat im Gerät (filesDir/diagnostics/foldex_diag.jsonl, max. 5 MB / 500 Einträge) und werden nicht automatisch hochgeladen. Vor manuellem Teilen werden sensible Felder (Passwörter, PINs, Token, Geheimnisse, Auth-Header, Tresorpfade) maskiert. Bitte prüfen Sie Berichte vor dem Versand."
+              ]
+            },
+            {
+              h: "6. Zwischenspeicher & Löschung",
+              p: [
+                "Temporäre Caches verbleiben im privaten App-Cache (APK-Symbol-Extraktion wird nach dem Lesen gelöscht). Daten können in der App, über App-Speicher löschen oder durch Deinstallation entfernt werden."
+              ]
+            },
+            {
+              h: "7. Open-Source-Bibliotheken",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle und SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Datenschutz von Kindern",
+              p: [
+                "Foldex ist ein allgemeines Hilfsprogramm und erhebt wissentlich keine personenbezogenen Daten von Kindern."
+              ]
+            },
+            {
+              h: "9. Änderungen dieser Erklärung",
+              p: [
+                "Bei künftigen Funktions- oder Datenänderungen werden diese Seite und das Gültigkeitsdatum aktualisiert und in der App unter Über verlinkt."
+              ]
+            },
+            {
+              h: "10. Kontakt",
+              p: [
+                "Bei Fragen zum Datenschutz erreichen Sie motlak unter motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        es: {
+          dir: "ltr",
+          langLabel: "Idioma",
+          title: "Política de Privacidad de Foldex",
+          effective: "Fecha de vigencia: 29 de diciembre de 2026",
+          devLabel: "Desarrollador: motlak",
+          contactLabel: "Contacto:",
+          footer: "Foldex — Gestor de archivos y documentos sin conexión",
+          sections: [
+            {
+              h: "1. Resumen",
+              p: [
+                "Foldex (paquete: motlak.foldex) es un gestor de archivos, visor multimedia y kit de documentos sin conexión creado por motlak. Sus archivos, documentos, notas, bóveda, ajustes y registros permanecen en su dispositivo. No muestra anuncios, no incluye rastreadores, analíticas, Firebase ni SDK de fallos de terceros, no requiere cuenta y no recopila, vende ni alquila datos personales."
+              ]
+            },
+            {
+              h: "2. Uso sin conexión y red opcional",
+              p: [
+                "El interruptor maestro sin conexión viene activado por defecto. Los 7 módulos opcionales de red (Consola Web, Radar LAN, SMB/SFTP/WebDAV, Descargas, Cast/DLNA, Escáner LAN y Sincronización Delta) permanecen desactivados hasta que usted los habilite."
+              ],
+              li: [
+                "Transferencia local entre teléfonos (Wi-Fi / Bluetooth / QR): Solo funciona en sesiones iniciadas por el usuario con cifrado AES-256-GCM de un solo uso y se cierra al finalizar o salir.",
+                "Conexiones externas: Las conexiones manuales a servidores, enlaces de descarga, Google Play o envíos a otras apps se realizan directamente con ese destino bajo sus propias políticas.",
+                "Vista HTML aislada: WebView desactiva acceso a archivos/contenido y bloquea solicitudes externas."
+              ]
+            },
+            {
+              h: "3. Procesamiento local y cifrado",
+              p: [
+                "Exploración, miniaturas, compresión, edición de documentos, metadatos, duplicados, bóvedas (.cfvault) y copias de ajustes (.fdxbak) se procesan localmente."
+              ],
+              li: [
+                "Base de datos: Room cifrada (foldex_secure.db) con SQLCipher 4.22.0 y clave de 256 bits protegida por Android Keystore.",
+                "Bóvedas y copias portátiles: .cfvault y .fdxbak usan Argon2id y AES-256-GCM. Las claves dependen solo de usted; no se pueden recuperar si se pierden.",
+                "Sin OCR ni descargas dinámicas: No incluye ni descarga ML Kit, Tesseract ni modelos OCR."
+              ]
+            },
+            {
+              h: "4. Permisos y finalidad",
+              li: [
+                "Almacenamiento (READ_EXTERNAL_STORAGE hasta Android 12; WRITE_EXTERNAL_STORAGE hasta Android 10): Gestionar y respaldar archivos en almacenamiento interno, SD o USB-OTG.",
+                "Diferencia de edición: Google Play (1.1.0-play) NO declara MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES ni QUERY_ALL_PACKAGES. Solo Direct Full (1.1.0-direct) los declara para gestión total y copia/instalación de APK/.apks.",
+                "Cámara (opcional): Solo para captura documental o escaneo QR local con ZXing en Java puro, sin subidas.",
+                "Bluetooth y Wi-Fi local (opcional): Solo en transferencias entre teléfonos. En Android 12+, BLUETOOTH_SCAN declara neverForLocation. Los permisos antiguos solo aplican hasta Android 11 (maxSdkVersion 30).",
+                "Contactos (opcional): Solo al transferir Contactos o fusionar un archivo .vcf local; existe alternativa manual .vcf sin permiso.",
+                "Biometría (USE_BIOMETRIC): Bloqueo opcional mediante BiometricPrompt sin leer ni guardar datos biométricos.",
+                "Notificaciones y arranque (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Recordatorios locales opcionales de garantías/recibos.",
+                "Wake Lock y servicio en primer plano (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Evita cortes en transferencias grandes, archivos o limpieza opcional mientras carga.",
+                "Estado de red y multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Estado de conexión, IP local y funciones SSDP opcionales."
+              ],
+              p: [
+                "Foldex no solicita SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE ni RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Registros locales de diagnóstico",
+              p: [
+                "Se guardan solo en el dispositivo (filesDir/diagnostics/foldex_diag.jsonl, máx. 5 MB / 500 entradas) sin subidas automáticas. Antes de compartir manualmente se ocultan campos sensibles (contraseñas, PIN, tokens, secretos, cabeceras auth y rutas de bóveda). Revise el informe antes de enviarlo."
+              ]
+            },
+            {
+              h: "6. Caché temporal y eliminación",
+              p: [
+                "Las cachés quedan en el directorio privado (iconos temporales de APK se borran tras leerse). Puede borrar datos en la app, limpiar el almacenamiento en Android o desinstalar Foldex."
+              ]
+            },
+            {
+              h: "7. Bibliotecas de código abierto",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle y SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Privacidad infantil",
+              p: [
+                "Foldex es una utilidad general y no recopila deliberadamente datos personales de menores."
+              ]
+            },
+            {
+              h: "9. Cambios en esta política",
+              p: [
+                "Si cambian las funciones o prácticas de datos, se actualizarán esta página y su fecha de vigencia desde la sección Acerca de."
+              ]
+            },
+            {
+              h: "10. Contacto",
+              p: [
+                "Para consultas sobre privacidad, contacte a motlak en motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        fa: {
+          dir: "rtl",
+          langLabel: "زبان",
+          title: "سیاست حفظ حریم خصوصی Foldex",
+          effective: "تاریخ اجرا: ۲۹ دسامبر ۲۰۲۶",
+          devLabel: "توسعه‌دهنده: motlak",
+          contactLabel: "تماس:",
+          footer: "Foldex — مدیر فایل و ابزار اسناد آفلاین",
+          sections: [
+            {
+              h: "۱. نمای کلی",
+              p: [
+                "برنامه Foldex (شناسه بسته: motlak.foldex) یک مدیر فایل، مرورگر رسانه و مجموعه ابزار اسناد آفلاین‌محور ساخته motlak است. فایل‌ها، اسناد، یادداشت‌ها، گاوصندوق، تنظیمات و گزارش‌های عیب‌یابی فقط روی دستگاه شما باقی می‌مانند. این برنامه تبلیغات ندارد، از ابزارهای ردیابی، تحلیل، Firebase یا گزارش‌دهنده خودکار خطا استفاده نمی‌کند، نیاز به حساب کاربری ندارد و اطلاعات شخصی را جمع‌آوری، فروش یا اجاره نمی‌دهد."
+              ]
+            },
+            {
+              h: "۲. ساختار آفلاین و شبکه اختیاری",
+              p: [
+                "کلید قطع سراسری شبکه به‌صورت پیش‌فرض روشن است. هر ۷ بخش شبکه اختیاری (کنسول وب، رادار LAN، SMB/SFTP/WebDAV، دانلودر، Cast/DLNA، اسکنر LAN و همگام‌سازی دلتا) تا زمانی که خودتان فعال نکنید خاموش می‌مانند."
+              ],
+              li: [
+                "انتقال محلی بین دو گوشی (وای‌فای / بلوتوث / QR): فقط در نشست دستی کاربر با رمزنگاری یک‌بارمصرف AES-256-GCM انجام می‌شود و پس از پایان بسته می‌شود.",
+                "اتصالات خارجی: هنگام اتصال دستی به سرور، دانلود لینک، باز کردن Google Play یا اشتراک‌گذاری با سایر برنامه‌ها، داده مستقیماً طبق سیاست همان مقصد تبادل می‌شود.",
+                "پیش‌نمایش ایزوله HTML: در WebView دسترسی به فایل/محتوا غیرفعال و درخواست‌های خارجی مسدود هستند."
+              ]
+            },
+            {
+              h: "۳. پردازش محلی و رمزنگاری",
+              p: [
+                "همه عملیات اصلی (مرور فایل، بندانگشتی‌ها، فشرده‌سازی، نمایش/ویرایش اسناد، فراداده، یافتن تکراری‌ها، گاوصندوق .cfvault و پشتیبان .fdxbak) به‌صورت محلی انجام می‌شوند."
+              ],
+              li: [
+                "پایگاه داده: پایگاه Room رمزنگاری‌شده (foldex_secure.db) با SQLCipher 4.22.0 و کلید ۲۵۶ بیتی محافظت‌شده توسط Android Keystore.",
+                "گاوصندوق و پشتیبان قابل حمل: .cfvault و .fdxbak از Argon2id و AES-256-GCM استفاده می‌کنند. کلیدها فقط در اختیار شماست و بازیابی رمز فراموش‌شده ممکن نیست.",
+                "بدون OCR و دانلود پویا: هیچ کتابخانه ML Kit، Tesseract یا مدل OCR در برنامه گنجانده یا دانلود نمی‌شود."
+              ]
+            },
+            {
+              h: "۴. مجوزها و کاربرد آن‌ها",
+              li: [
+                "حافظه (READ_EXTERNAL_STORAGE تا اندروید ۱۲؛ WRITE_EXTERNAL_STORAGE تا اندروید ۱۰): مدیریت و پشتیبان‌گیری فایل‌های انتخابی در حافظه داخلی، کارت SD یا USB-OTG.",
+                "تفاوت نسخه‌ها: نسخه Google Play (1.1.0-play) مجوزهای MANAGE_EXTERNAL_STORAGE، REQUEST_INSTALL_PACKAGES و QUERY_ALL_PACKAGES را درخواست نمی‌کند. این موارد فقط در نسخه Direct Full (1.1.0-direct) برای مدیریت مستقیم فایل‌ها و بررسی/نصب APK/.apks فعال است.",
+                "دوربین (اختیاری): فقط برای عکاسی از سند یا اسکن QR جفت‌سازی؛ پردازش محلی با ZXing جاوا خالص بدون آپلود.",
+                "بلوتوث و وای‌فای محلی (اختیاری): فقط حین انتقال دستی. در اندروید ۱۲ به بالا، BLUETOOTH_SCAN با پرچم neverForLocation ثبت شده و برای موقعیت‌یابی استفاده نمی‌شود. مجوزهای قدیمی فقط تا اندروید ۱۱ کاربرد دارند (maxSdkVersion 30).",
+                "مخاطبین (اختیاری): فقط هنگام انتخاب مخاطبین در انتقال یا ادغام فایل محلی .vcf؛ روش دستی .vcf بدون مجوز هم در دسترس است.",
+                "زیست‌سنجی (USE_BIOMETRIC): فقط برای قفل اختیاری با BiometricPrompt؛ هیچ داده بیومتریک خوانده یا ذخیره نمی‌شود.",
+                "اعلان و راه‌اندازی (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): یادآوری‌های محلی اختیاری رسید و گارانتی.",
+                "بیدار نگه‌داشتن و سرویس پیش‌زمینه (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): جلوگیری از قطع انتقال‌های بزرگ، آرشیو یا پاک‌سازی اختیاری سطل زباله حین شارژ.",
+                "وضعیت شبکه و مولتی‌کست (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): بررسی اتصال، نمایش IP محلی و قابلیت‌های اختیاری SSDP."
+              ],
+              p: [
+                "برنامه Foldex مجوزهای SYSTEM_ALERT_WINDOW، BIND_VPN_SERVICE، BIND_ACCESSIBILITY_SERVICE یا RECORD_AUDIO را درخواست نمی‌کند."
+              ]
+            },
+            {
+              h: "۵. گزارش‌های عیب‌یابی محلی",
+              p: [
+                "گزارش‌ها فقط در حافظه خصوصی برنامه (filesDir/diagnostics/foldex_diag.jsonl حداکثر 5 MB / 500 رکورد) ذخیره می‌شوند و هرگز خودکار ارسال نمی‌شوند. پیش از اشتراک‌گذاری دستی، موارد حساس (رمزها، PIN، توکن‌ها، کلیدها و مسیر گاوصندوق) پنهان می‌شوند."
+              ]
+            },
+            {
+              h: "۶. حافظه پنهان و حذف داده‌ها",
+              p: [
+                "فایل‌های موقت در کش خصوصی باقی می‌مانند (آیکون‌های موقت APK پس از خواندن حذف می‌شوند). حذف از داخل برنامه، پاک کردن داده‌های برنامه در اندروید یا حذف نصب تمام داده‌های خصوصی را پاک می‌کند."
+              ]
+            },
+            {
+              h: "۷. کتابخانه‌های متن‌باز",
+              p: [
+                "Jetpack Compose، AndroidX، Room، WorkManager، DataStore، ExifInterface، DocumentFile، Navigation Compose، Media3، Kotlin Coroutines & Serialization، Apache Commons Compress، ZXing Core، BouncyCastle و SQLCipher for Android."
+              ]
+            },
+            {
+              h: "۸. حریم خصوصی کودکان",
+              p: [
+                "Foldex یک ابزار عمومی است و آگاهانه هیچ داده شخصی از کودکان جمع‌آوری نمی‌کند."
+              ]
+            },
+            {
+              h: "۹. تغییرات این سیاست",
+              p: [
+                "در صورت تغییر قابلیت‌ها در نسخه‌های آینده، این صفحه و تاریخ اجرای آن به‌روزرسانی و از بخش درباره برنامه پیوند داده می‌شود."
+              ]
+            },
+            {
+              h: "۱۰. تماس",
+              p: [
+                "برای پرسش‌های حریم خصوصی با motlak از طریق motlak93397@gmail.com تماس بگیرید."
+              ]
+            }
+          ]
+        },
+
+        fr: {
+          dir: "ltr",
+          langLabel: "Langue",
+          title: "Politique de confidentialité de Foldex",
+          effective: "Date d'effet : 29 décembre 2026",
+          devLabel: "Développeur : motlak",
+          contactLabel: "Contact :",
+          footer: "Foldex — Gestionnaire de fichiers et documents hors ligne",
+          sections: [
+            {
+              h: "1. Aperçu",
+              p: [
+                "Foldex (paquet : motlak.foldex) est un gestionnaire de fichiers, lecteur multimédia et outil documentaire hors ligne développé par motlak. Vos fichiers, documents, notes, coffre-fort, paramètres et journaux restent sur votre appareil. Foldex n'affiche aucune publicité, n'intègre aucun SDK tiers de publicité, d'analyse, Firebase ou rapport de plantage automatique, ne requiert aucun compte et ne collecte, vend ni loue de données personnelles."
+              ]
+            },
+            {
+              h: "2. Fonctionnement hors ligne et réseau optionnel",
+              p: [
+                "Le coupe-circuit réseau global est activé par défaut. Les 7 modules réseau optionnels (Console Web, Radar LAN, SMB/SFTP/WebDAV, Téléchargeur, Cast/DLNA, Scanner LAN, Sync Delta) restent désactivés jusqu'à activation manuelle."
+              ],
+              li: [
+                "Transfert local entre téléphones (Wi-Fi / Bluetooth / QR) : Actif uniquement sur session manuelle avec chiffrement AES-256-GCM à usage unique, fermé automatiquement à la fin.",
+                "Connexions externes : Les connexions serveur manuelles, URL téléchargées, liens Google Play ou partages vers d'autres apps se font directement avec la destination choisie.",
+                "Aperçu HTML isolé : Le WebView désactive l'accès aux fichiers/contenus et bloque les requêtes externes."
+              ]
+            },
+            {
+              h: "3. Traitement local et chiffrement",
+              p: [
+                "Navigation, vignettes, compression, édition documentaire, métadonnées, doublons, coffres (.cfvault) et sauvegardes (.fdxbak) s'exécutent localement."
+              ],
+              li: [
+                "Base de données : Room chiffrée (foldex_secure.db) via SQLCipher 4.22.0 et clé 256 bits protégée par Android Keystore.",
+                "Coffres et sauvegardes portables : .cfvault et .fdxbak utilisent Argon2id et AES-256-GCM. Les mots de passe perdus ne peuvent pas être récupérés.",
+                "Sans OCR ni téléchargements dynamiques : Aucun ML Kit, Tesseract ni modèle OCR n'est embarqué ou téléchargé."
+              ]
+            },
+            {
+              h: "4. Autorisations et objectifs",
+              li: [
+                "Stockage (READ_EXTERNAL_STORAGE jusqu'à Android 12 ; WRITE_EXTERNAL_STORAGE jusqu'à Android 10) : Gérer et sauvegarder les fichiers choisis (interne, SD, USB-OTG).",
+                "Différence d'édition : La version Google Play (1.1.0-play) ne déclare PAS MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES ni QUERY_ALL_PACKAGES. Seule Direct Full (1.1.0-direct) les déclare pour l'accès complet et la gestion/installation d'APK/.apks.",
+                "Caméra (optionnelle) : Capture documentaire ou scan QR local via ZXing Java pur, sans envoi.",
+                "Bluetooth et Wi-Fi local (optionnels) : Uniquement pendant un transfert local. Sur Android 12+, BLUETOOTH_SCAN porte neverForLocation ; les anciens droits s'arrêtent à Android 11 (maxSdkVersion 30).",
+                "Contacts (optionnels) : Uniquement si vous transférez les contacts ou fusionnez un .vcf local ; l'export/import manuel .vcf ne requiert aucun droit.",
+                "Biométrie (USE_BIOMETRIC) : Verrouillage optionnel via BiometricPrompt sans lecture ni stockage de données biométriques.",
+                "Notifications et démarrage (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED) : Rappels locaux optionnels.",
+                "Wake Lock et service de premier plan (WAKE_LOCK, WorkManager FOREGROUND_SERVICE) : Évite l'interruption des gros transferts, archives ou maintenance optionnelle en charge.",
+                "État réseau et multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE) : Détection de connexion, IP locale et options SSDP."
+              ],
+              p: [
+                "Foldex ne demande pas SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE ni RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Journaux de diagnostic locaux",
+              p: [
+                "Stockés en privé (filesDir/diagnostics/foldex_diag.jsonl, max. 5 Mo / 500 entrées), jamais envoyés automatiquement. Avant un partage manuel, les champs sensibles (mots de passe, PIN, jetons, secrets, en-têtes auth, chemins de coffre) sont masqués."
+              ]
+            },
+            {
+              h: "6. Caches temporaires et suppression",
+              p: [
+                "Les caches restent dans le dossier privé (les icônes APK temporaires sont supprimées après lecture). Vous pouvez tout supprimer via l'app, Effacer les données Android ou la désinstallation."
+              ]
+            },
+            {
+              h: "7. Bibliothèques open source",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle et SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Protection des enfants",
+              p: [
+                "Foldex est un utilitaire général et ne collecte pas sciemment de données personnelles d'enfants."
+              ]
+            },
+            {
+              h: "9. Modifications",
+              p: [
+                "Toute évolution sera reflétée ici avec une nouvelle date d'effet et liée depuis la section À propos."
+              ]
+            },
+            {
+              h: "10. Contact",
+              p: [
+                "Pour toute question : motlak — motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        hi: {
+          dir: "ltr",
+          langLabel: "भाषा",
+          title: "Foldex गोपनीयता नीति",
+          effective: "प्रभावी तिथि: 29 दिसंबर 2026",
+          devLabel: "डेवलपर: motlak",
+          contactLabel: "संपर्क:",
+          footer: "Foldex — ऑफ़लाइन फ़ाइल मैनेजर और दस्तावेज़ टूलकिट",
+          sections: [
+            {
+              h: "1. परिचय",
+              p: [
+                "Foldex (पैकेज: motlak.foldex) motlak द्वारा निर्मित एक ऑफ़लाइन-प्रथम फ़ाइल मैनेजर, मीडिया ब्राउज़र और दस्तावेज़ टूलकिट है। आपकी फ़ाइलें, दस्तावेज़, नोट्स, वॉल्ट डेटा, सेटिंग्स और डायग्नोस्टिक लॉग केवल आपके डिवाइस पर रहते हैं। इसमें कोई विज्ञापन, ट्रैकर, एनालिटिक्स, Firebase या स्वचालित क्रैश SDK नहीं है, न ही खाता बनाने की आवश्यकता है, और कोई व्यक्तिगत डेटा एकत्र, बेचा या किराए पर नहीं दिया जाता।"
+              ]
+            },
+            {
+              h: "2. ऑफ़लाइन आर्किटेक्चर और वैकल्पिक नेटवर्क",
+              p: [
+                "मास्टर ऑफ़लाइन स्विच डिफ़ॉल्ट रूप से चालू रहता है। सभी 7 वैकल्पिक नेटवर्क मॉड्यूल (Web Console, LAN Radar, SMB/SFTP/WebDAV, Downloader, Cast/DLNA, LAN Scanner, Delta Sync) तब तक बंद रहते हैं जब तक आप उन्हें स्वयं चालू न करें।"
+              ],
+              li: [
+                "लोकल फ़ोन-टू-फ़ोन ट्रांसफ़र (Wi-Fi / Bluetooth / QR): केवल मैनुअल सत्र में AES-256-GCM एन्क्रिप्शन के साथ चलता है और समाप्त या बंद होने पर बंद हो जाता है।",
+                "बाहरी कनेक्शन: किसी सर्वर से जुड़ने, URL डाउनलोड करने, Google Play खोलने या अन्य ऐप में साझा करने पर डेटा सीधे उस गंतव्य की नीति के अनुसार आदान-प्रदान होता है।",
+                "सैंडबॉक्स्ड HTML प्रीव्यू: WebView फ़ाइल/कंटेंट एक्सेस बंद रखता है और बाहरी अनुरोध रोकता है।"
+              ]
+            },
+            {
+              h: "3. स्थानीय प्रोसेसिंग और एन्क्रिप्शन",
+              p: [
+                "ब्राउज़िंग, थंबनेल, कम्प्रेशन, दस्तावेज़ संपादन, मेटाडेटा, डुप्लिकेट स्कैन, .cfvault वॉल्ट और .fdxbak बैकअप स्थानीय रूप से चलते हैं।"
+              ],
+              li: [
+                "डेटाबेस: SQLCipher 4.22.0 और Android Keystore समर्थित 256-बिट कुंजी के साथ एन्क्रिप्टेड Room डेटाबेस (foldex_secure.db)।",
+                "पोर्टेबल वॉल्ट और बैकअप: .cfvault और .fdxbak में Argon2id और AES-256-GCM का उपयोग होता है। खोए पासवर्ड डेवलपर पुनर्प्राप्त नहीं कर सकता।",
+                "कोई OCR या ऑन-डिमांड डाउनलोड नहीं: ML Kit, Tesseract या OCR मॉडल शामिल या डाउनलोड नहीं किए जाते।"
+              ]
+            },
+            {
+              h: "4. अनुमतियाँ और उद्देश्य",
+              li: [
+                "स्टोरेज (Android 12 तक READ_EXTERNAL_STORAGE; Android 10 तक WRITE_EXTERNAL_STORAGE): आंतरिक स्टोरेज, SD कार्ड या USB-OTG पर चुनी गई फ़ाइलों का प्रबंधन और बैकअप।",
+                "संस्करण अंतर: Google Play संस्करण (1.1.0-play) MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES या QUERY_ALL_PACKAGES नहीं माँगता। ये केवल स्वतंत्र Direct Full संस्करण (1.1.0-direct) में APK/.apks व पूर्ण फ़ाइल प्रबंधन हेतु हैं।",
+                "कैमरा (वैकल्पिक): केवल दस्तावेज़ कैप्चर या स्थानीय QR पेयरिंग (शुद्ध Java ZXing); कोई अपलोड नहीं।",
+                "ब्लूटूथ व लोकल Wi-Fi (वैकल्पिक): केवल फ़ोन-टू-फ़ोन ट्रांसफ़र हेतु। Android 12+ पर BLUETOOTH_SCAN में neverForLocation लगा है; पुरानी अनुमतियाँ Android 11 (maxSdkVersion 30) तक हैं।",
+                "संपर्क (वैकल्पिक): केवल ट्रांसफ़र में संपर्क चुनने या स्थानीय .vcf मर्ज करने पर; बिना अनुमति के मैनुअल .vcf विकल्प उपलब्ध है।",
+                "बायोमेट्रिक्स (USE_BIOMETRIC): वैकल्पिक ऐप लॉक (BiometricPrompt); कोई बायोमेट्रिक डेटा पढ़ा या संग्रहीत नहीं किया जाता।",
+                "सूचनाएँ और बूट (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): वैकल्पिक स्थानीय रिमाइंडर।",
+                "वेक लॉक व फ़ोरग्राउंड सेवा (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): बड़े ट्रांसफ़र, आर्काइव या चार्जिंग के दौरान वैकल्पिक ट्रैश रखरखाव हेतु।",
+                "नेटवर्क स्थिति व मल्टीकास्ट (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): कनेक्शन जाँच, स्थानीय IP प्रदर्शन व वैकल्पिक SSDP सुविधाएँ।"
+              ],
+              p: [
+                "Foldex SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE या RECORD_AUDIO नहीं माँगता।"
+              ]
+            },
+            {
+              h: "5. स्थानीय डायग्नोस्टिक लॉग",
+              p: [
+                "लॉग केवल निजी स्टोरेज (filesDir/diagnostics/foldex_diag.jsonl, अधिकतम 5 MB / 500 प्रविष्टियाँ) में सहेजे जाते हैं और अपने आप अपलोड नहीं होते। साझा करने से पहले संवेदनशील फ़ील्ड (पासवर्ड, PIN, टोकन, सीक्रेट, auth हेडर, वॉल्ट पथ) छिपाए जाते हैं।"
+              ]
+            },
+            {
+              h: "6. अस्थायी कैश और डेटा हटाना",
+              p: [
+                "अस्थायी कैश निजी डायरेक्टरी में रहते हैं (APK आइकन फ़ाइलें पढ़ने के बाद हट जाती हैं)। आप ऐप के भीतर, Android Clear Storage या अनइंस्टॉल करके डेटा हटा सकते हैं।"
+              ]
+            },
+            {
+              h: "7. ओपन-सोर्स लाइब्रेरी",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle और SQLCipher for Android।"
+              ]
+            },
+            {
+              h: "8. बच्चों की गोपनीयता",
+              p: [
+                "Foldex एक सामान्य उपयोगिता ऐप है और जानबूझकर बच्चों की व्यक्तिगत जानकारी एकत्र नहीं करता।"
+              ]
+            },
+            {
+              h: "9. नीति में बदलाव",
+              p: [
+                "भविष्य में परिवर्तन होने पर यह पृष्ठ और प्रभावी तिथि अपडेट होगी व ऐप के About अनुभाग से जुड़ी रहेगी।"
+              ]
+            },
+            {
+              h: "10. संपर्क",
+              p: [
+                "गोपनीयता प्रश्नों के लिए motlak से motlak93397@gmail.com पर संपर्क करें।"
+              ]
+            }
+          ]
+        },
+
+        id: {
+          dir: "ltr",
+          langLabel: "Bahasa",
+          title: "Kebijakan Privasi Foldex",
+          effective: "Tanggal Berlaku: 29 Desember 2026",
+          devLabel: "Pengembang: motlak",
+          contactLabel: "Kontak:",
+          footer: "Foldex — Pengelola File & Dokumen Offline",
+          sections: [
+            {
+              h: "1. Ringkasan",
+              p: [
+                "Foldex (paket: motlak.foldex) adalah pengelola file, peramban media, dan alat dokumen offline-first dari motlak. File, dokumen, catatan, brankas, pengaturan, dan log tetap berada di perangkat Anda. Foldex tidak menampilkan iklan, tidak menyertakan pelacak, analitik, Firebase, atau SDK crash pihak ketiga, tidak memerlukan akun, serta tidak mengumpulkan, menjual, atau menyewakan data pribadi."
+              ]
+            },
+            {
+              h: "2. Mode Offline & Jaringan Opsional",
+              p: [
+                "Sakelar Mati Jaringan Utama aktif secara default. Ketujuh modul jaringan opsional (Konsol Web, Radar LAN, SMB/SFTP/WebDAV, Pengunduh, Cast/DLNA, Pemindai LAN, Sinkronisasi Delta) tetap nonaktif sampai Anda mengaktifkannya."
+              ],
+              li: [
+                "Transfer Lokal Antar Ponsel (Wi-Fi / Bluetooth / QR): Berjalan hanya dalam sesi manual dengan enkripsi AES-256-GCM sekali pakai dan otomatis ditutup setelah selesai.",
+                "Koneksi Eksternal: Saat terhubung ke server manual, mengunduh URL, membuka Google Play, atau berbagi ke aplikasi lain, data langsung bertukar dengan tujuan tersebut sesuai kebijakannya.",
+                "Pratinjau HTML Terisolasi: WebView menonaktifkan akses file/konten dan memblokir permintaan eksternal."
+              ]
+            },
+            {
+              h: "3. Pemrosesan Lokal & Enkripsi",
+              p: [
+                "Semua fungsi inti — penjelajahan, thumbnail, kompresi, pengeditan dokumen, metadata, pemindaian duplikat, brankas (.cfvault), dan cadangan (.fdxbak) — berjalan lokal."
+              ],
+              li: [
+                "Database: Room terenkripsi (foldex_secure.db) dengan SQLCipher 4.22.0 dan kunci 256-bit Android Keystore.",
+                "Brankas & Cadangan Portabel: .cfvault dan .fdxbak memakai Argon2id dan AES-256-GCM. Kunci hanya dikendalikan Anda; kata sandi yang hilang tidak dapat dipulihkan.",
+                "Tanpa OCR atau Unduhan Dinamis: Tidak menyertakan atau mengunduh ML Kit, Tesseract, atau model OCR."
+              ]
+            },
+            {
+              h: "4. Izin Aplikasi & Tujuannya",
+              li: [
+                "Penyimpanan (READ_EXTERNAL_STORAGE hingga Android 12; WRITE_EXTERNAL_STORAGE hingga Android 10): Mengelola dan mencadangkan file pilihan di memori internal, kartu SD, atau USB-OTG.",
+                "Perbedaan Edisi: Versi Google Play (1.1.0-play) TIDAK mendeklarasikan MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES, atau QUERY_ALL_PACKAGES. Hanya Direct Full (1.1.0-direct) yang menggunakannya untuk manajemen penuh dan inspeksi/instalasi APK/.apks.",
+                "Kamera (opsional): Hanya untuk menangkap dokumen atau memindai QR lokal dengan ZXing Java murni, tanpa unggahan.",
+                "Bluetooth & Wi-Fi Lokal (opsional): Hanya saat transfer antar ponsel. Di Android 12+, BLUETOOTH_SCAN memakai neverForLocation; izin lama berlaku hingga Android 11 (maxSdkVersion 30).",
+                "Kontak (opsional): Hanya bila memilih Kontak saat transfer atau menggabungkan file .vcf lokal; ekspor/impor manual .vcf tetap bisa tanpa izin.",
+                "Biometrik (USE_BIOMETRIC): Kunci aplikasi opsional lewat BiometricPrompt tanpa membaca atau menyimpan data biometrik.",
+                "Notifikasi & Boot (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Pengingat garansi/kuitansi lokal opsional.",
+                "Wake Lock & Layanan Latar Depan (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Menjaga transfer besar, arsip, atau pembersihan sampah opsional saat mengisi daya.",
+                "Status Jaringan & Multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Cek konektivitas, IP lokal, dan fitur SSDP opsional."
+              ],
+              p: [
+                "Foldex tidak meminta SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE, atau RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Log Diagnostik Lokal",
+              p: [
+                "Log disimpan secara privat di perangkat (filesDir/diagnostics/foldex_diag.jsonl, maks. 5 MB / 500 entri) dan tidak pernah diunggah otomatis. Bidang sensitif (kata sandi, PIN, token, rahasia, header auth, jalur brankas) disamarkan sebelum dibagikan manual."
+              ]
+            },
+            {
+              h: "6. Cache Sementara & Penghapusan",
+              p: [
+                "Cache tersimpan di direktori privat (ekstraksi ikon APK sementara dihapus setelah dibaca). Anda dapat menghapus data dari aplikasi, Hapus Penyimpanan Android, atau mencopot Foldex."
+              ]
+            },
+            {
+              h: "7. Pustaka Sumber Terbuka",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle, dan SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Privasi Anak",
+              p: [
+                "Foldex adalah aplikasi utilitas umum dan tidak dengan sengaja mengumpulkan data pribadi anak-anak."
+              ]
+            },
+            {
+              h: "9. Perubahan Kebijakan",
+              p: [
+                "Perubahan fitur atau praktik data akan diperbarui di halaman ini beserta tanggal berlaku barunya dan ditautkan dari menu Tentang."
+              ]
+            },
+            {
+              h: "10. Kontak",
+              p: [
+                "Pertanyaan privasi dapat dikirim ke motlak melalui motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        it: {
+          dir: "ltr",
+          langLabel: "Lingua",
+          title: "Informativa sulla privacy di Foldex",
+          effective: "Data di entrata in vigore: 29 dicembre 2026",
+          devLabel: "Sviluppatore: motlak",
+          contactLabel: "Contatto:",
+          footer: "Foldex — Gestore file e documenti offline",
+          sections: [
+            {
+              h: "1. Panoramica",
+              p: [
+                "Foldex (pacchetto: motlak.foldex) è un gestore di file, browser multimediale e kit documenti offline-first sviluppato da motlak. File, documenti, note, cassaforte, impostazioni e log restano sul dispositivo. Non mostra pubblicità, non include SDK di terze parti per annunci, analisi, Firebase o crash automatici, non richiede account e non raccoglie, vende né affitta dati personali."
+              ]
+            },
+            {
+              h: "2. Architettura offline e rete opzionale",
+              p: [
+                "L'interruttore principale offline è attivo per impostazione predefinita. Tutti i 7 moduli di rete opzionali (Console Web, Radar LAN, SMB/SFTP/WebDAV, Downloader, Cast/DLNA, Scanner LAN, Sync Delta) restano spenti finché non li attivi manualmente."
+              ],
+              li: [
+                "Trasferimento locale tra telefoni (Wi-Fi / Bluetooth / QR): Attivo solo in sessioni avviate dall'utente con cifratura AES-256-GCM monouso e chiuso al termine.",
+                "Connessioni esterne: Server manuali, download da URL, Google Play o condivisione verso altre app avvengono direttamente con la destinazione scelta.",
+                "Anteprima HTML isolata: WebView disabilita l'accesso a file/contenuti e blocca richieste esterne."
+              ]
+            },
+            {
+              h: "3. Elaborazione locale e cifratura",
+              p: [
+                "Navigazione, miniature, compressione, modifica documenti, metadati, duplicati, casseforti (.cfvault) e backup (.fdxbak) avvengono localmente."
+              ],
+              li: [
+                "Database: Room cifrato (foldex_secure.db) con SQLCipher 4.22.0 e chiave a 256 bit protetta da Android Keystore.",
+                "Casseforti e backup portabili: .cfvault e .fdxbak usano Argon2id e AES-256-GCM. Le chiavi restano solo a te; password perse non sono recuperabili.",
+                "Nessun OCR o download dinamico: Nessun ML Kit, Tesseract o modello OCR è incluso o scaricato."
+              ]
+            },
+            {
+              h: "4. Autorizzazioni e finalità",
+              li: [
+                "Archiviazione (READ_EXTERNAL_STORAGE fino ad Android 12; WRITE_EXTERNAL_STORAGE fino ad Android 10): Gestire e salvare file selezionati su memoria interna, SD o USB-OTG.",
+                "Differenze tra edizioni: Google Play (1.1.0-play) NON dichiara MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES o QUERY_ALL_PACKAGES. Solo Direct Full (1.1.0-direct) li dichiara per accesso completo e gestione/installazione APK/.apks.",
+                "Fotocamera (opzionale): Solo per acquisizione documenti o scansione QR locale con ZXing Java puro, senza caricamenti.",
+                "Bluetooth e Wi-Fi locale (opzionali): Solo durante il trasferimento tra telefoni. Su Android 12+, BLUETOOTH_SCAN imposta neverForLocation; i permessi legacy valgono fino ad Android 11 (maxSdkVersion 30).",
+                "Contatti (opzionali): Solo se selezioni Contatti nel trasferimento o unisci un file .vcf locale; opzione manuale .vcf disponibile senza permesso.",
+                "Biometria (USE_BIOMETRIC): Blocco opzionale tramite BiometricPrompt senza leggere né memorizzare dati biometrici.",
+                "Notifiche e avvio (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Promemoria locali opzionali di ricevute e garanzie.",
+                "Wake Lock e servizio in primo piano (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Evita interruzioni di trasferimenti grandi, archivi o manutenzione cestino in ricarica.",
+                "Stato rete e multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Controllo connettività, IP locale e funzioni SSDP opzionali."
+              ],
+              p: [
+                "Foldex non richiede SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE o RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Log diagnostici locali",
+              p: [
+                "I log risiedono nell'archivio privato (filesDir/diagnostics/foldex_diag.jsonl, max 5 MB / 500 voci) e non sono mai caricati automaticamente. I campi sensibili (password, PIN, token, segreti, header auth, percorsi cassaforte) vengono mascherati prima della condivisione manuale."
+              ]
+            },
+            {
+              h: "6. Cache temporanee e cancellazione",
+              p: [
+                "Le cache restano nella cartella privata (le icone APK temporanee sono eliminate subito dopo la lettura). Puoi rimuovere i dati dall'app, cancellando lo spazio in Android o disinstallando Foldex."
+              ]
+            },
+            {
+              h: "7. Librerie open source",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle e SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Privacy dei minori",
+              p: [
+                "Foldex è un'utility generica e non raccoglie consapevolmente dati personali di minori."
+              ]
+            },
+            {
+              h: "9. Modifiche",
+              p: [
+                "Eventuali modifiche saranno aggiornate qui con la nuova data di validità e collegate dalla sezione Informazioni."
+              ]
+            },
+            {
+              h: "10. Contatto",
+              p: [
+                "Per domande sulla privacy contatta motlak su motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        ja: {
+          dir: "ltr",
+          langLabel: "言語",
+          title: "Foldex プライバシーポリシー",
+          effective: "発効日: 2026年12月29日",
+          devLabel: "開発者: motlak",
+          contactLabel: "連絡先:",
+          footer: "Foldex — オフライン対応ファイル管理・文書ツールキット",
+          sections: [
+            {
+              h: "1. 概要",
+              p: [
+                "Foldex（パッケージ名: motlak.foldex）は motlak が開発したオフライン優先のファイル管理・メディア閲覧・文書ツールアプリです。ファイル、文書、メモ、保管庫の内容、設定、診断ログはお使いの端末内に保存されます。広告、第三者の追跡・解析ツール、Firebase、自動クラッシュ送信SDKは含まれておらず、アカウント不要で個人情報の収集・販売・貸与も行いません。"
+              ]
+            },
+            {
+              h: "2. オフライン設計と任意のネットワーク利用",
+              p: [
+                "一括オフラインスイッチは初期設定で有効です。7つの任意ネットワーク機能（Webコンソール、LANレーダー、SMB/SFTP/WebDAV、ダウンローダー、Cast/DLNA、LANスキャナー、差分同期）はユーザーが有効化するまで停止しています。"
+              ],
+              li: [
+                "端末間ローカル転送（Wi-Fi / Bluetooth / QR）: ユーザーが手動で開始したセッション内のみで一度きりの AES-256-GCM 暗号化フレームを使用し、完了または終了時に閉じられます。",
+                "外部接続: 手動のサーバー接続、URLダウンロード、Google Play表示、他アプリ共有時は開発者サーバーを経由せず、相手先の規約に従って直接通信します。",
+                "隔離HTMLプレビュー: 内蔵 WebView はファイル・コンテンツアクセスを無効化し、外部通信を遮断します。"
+              ]
+            },
+            {
+              h: "3. ローカル処理と暗号化",
+              p: [
+                "閲覧、サムネイル、圧縮、文書編集、メタデータ確認、重複検索、保管庫（.cfvault）、設定バックアップ（.fdxbak）はすべて端末内で処理されます。"
+              ],
+              li: [
+                "データベース: Android Keystore で保護された256ビット鍵と SQLCipher 4.22.0 による暗号化 Room DB（foldex_secure.db）。",
+                "保管庫とバックアップ: .cfvault と .fdxbak は Argon2id と AES-256-GCM を使用します。鍵はユーザー管理のため紛失時は復元できません。",
+                "OCR・動的ダウンロードなし: ML Kit、Tesseract、OCRモデル、動的モジュールは含まれずダウンロードもされません。"
+              ]
+            },
+            {
+              h: "4. 権限とその目的",
+              li: [
+                "ストレージ（Android 12まで READ_EXTERNAL_STORAGE、Android 10まで WRITE_EXTERNAL_STORAGE）: 内部ストレージ・SDカード・USB-OTG上の選択ファイルの整理とバックアップ。",
+                "エディション差異: Google Play版（1.1.0-play）は MANAGE_EXTERNAL_STORAGE、REQUEST_INSTALL_PACKAGES、QUERY_ALL_PACKAGES を宣言しません。Direct Full版（1.1.0-direct）のみ全ファイル管理やAPK/.apksの検査・バックアップ・インストールのため宣言します。",
+                "カメラ（任意）: 文書撮影またはQRペアリング専用。純粋Javaの ZXing で端末内処理し、アップロードは行いません。",
+                "Bluetooth・ローカルWi-Fi（任意）: 端末間転送時のみ。Android 12以降は BLUETOOTH_SCAN に neverForLocation を付与し位置特定に使用しません（旧権限は maxSdkVersion 30）。",
+                "連絡先（任意）: 転送で連絡先を選んだ場合やローカル .vcf 統合時のみ。権限なしでの手動 .vcf 入出力も可能です。",
+                "生体認証（USE_BIOMETRIC）: 任意のアプリロック（BiometricPrompt）用。生体情報の読み取り・保存は行いません。",
+                "通知・起動受信（POST_NOTIFICATIONS、RECEIVE_BOOT_COMPLETED）: 任意のローカル保証/領収書リマインダー用。",
+                "Wake Lock・フォアグラウンドサービス（WAKE_LOCK、WorkManager FOREGROUND_SERVICE）: 大容量転送、圧縮、充電中のみの任意ゴミ箱整理の中断防止用。",
+                "ネットワーク状態・マルチキャスト（INTERNET、ACCESS_NETWORK_STATE、ACCESS_WIFI_STATE、CHANGE_WIFI_MULTICAST_STATE）: 接続確認、ローカルIP表示、任意のSSDP機能用。"
+              ],
+              p: [
+                "Foldex は SYSTEM_ALERT_WINDOW、BIND_VPN_SERVICE、BIND_ACCESSIBILITY_SERVICE、RECORD_AUDIO を要求しません。"
+              ]
+            },
+            {
+              h: "5. ローカル診断・クラッシュログ",
+              p: [
+                "ログは端末の非公開領域（filesDir/diagnostics/foldex_diag.jsonl、上限 5 MB / 500件）に保存され自動送信されません。手動共有前にパスワード・PIN・トークン・認証ヘッダー・保管庫パス等はマスクされます。"
+              ]
+            },
+            {
+              h: "6. 一時キャッシュと削除",
+              p: [
+                "一時キャッシュは非公開フォルダに保持されます（APKアイコン抽出用ファイルは読込後に削除）。アプリ内削除、Androidのストレージ消去、またはアンインストールで全データを消去できます。"
+              ]
+            },
+            {
+              h: "7. オープンソースライブラリ",
+              p: [
+                "Jetpack Compose、AndroidX、Room、WorkManager、DataStore、ExifInterface、DocumentFile、Navigation Compose、Media3、Kotlin Coroutines & Serialization、Apache Commons Compress、ZXing Core、BouncyCastle、SQLCipher for Android。"
+              ]
+            },
+            {
+              h: "8. 子どものプライバシー",
+              p: [
+                "Foldex は一般向けユーティリティであり、子どもから意図的に個人情報を収集しません。"
+              ]
+            },
+            {
+              h: "9. ポリシーの変更",
+              p: [
+                "機能やデータ取扱いの変更時には本ページと発効日を更新し、アプリ内の「情報」画面からリンクします。"
+              ]
+            },
+            {
+              h: "10. お問い合わせ",
+              p: [
+                "プライバシーに関するお問い合わせ: motlak（motlak93397@gmail.com）"
+              ]
+            }
+          ]
+        },
+
+        ko: {
+          dir: "ltr",
+          langLabel: "언어",
+          title: "Foldex 개인정보 처리방침",
+          effective: "시행일: 2026년 12월 29일",
+          devLabel: "개발자: motlak",
+          contactLabel: "연락처:",
+          footer: "Foldex — 오프라인 우선 파일 관리 및 문서 도구",
+          sections: [
+            {
+              h: "1. 개요",
+              p: [
+                "Foldex(패키지: motlak.foldex)는 motlak이 개발한 오프라인 우선 파일 관리자, 미디어 브라우저 및 문서 도구입니다. 파일, 문서, 메모, 금고 데이터, 설정, 진단 로그는 기기에만 저장됩니다. 광고, 제3자 추적·분석, Firebase 또는 자동 오류 전송 SDK가 없으며 계정 없이 사용되고 개인정보를 수집·판매·대여하지 않습니다."
+              ]
+            },
+            {
+              h: "2. 오프라인 구조 및 선택적 네트워크",
+              p: [
+                "전체 오프라인 차단 스위치는 기본 활성화되어 있습니다. 7개의 선택적 네트워크 모듈(웹 콘솔, LAN 레이더, SMB/SFTP/WebDAV, 다운로더, Cast/DLNA, LAN 스캐너, 델타 동기화)은 사용자가 켤 때까지 꺼져 있습니다."
+              ],
+              li: [
+                "기기 간 로컬 전송(Wi-Fi / Bluetooth / QR): 사용자가 시작한 세션 내에서 일회성 AES-256-GCM 암호화 프레임으로 동작하며 종료 시 닫힙니다.",
+                "외부 연결: 수동 서버 연결, URL 다운로드, Google Play 이동, 타 앱 공유는 개발자 서버를 거치지 않고 대상 서비스의 정책에 따라 직접 통신합니다.",
+                "격리 HTML 미리보기: 내장 WebView는 파일/콘텐츠 접근을 끄고 외부 요청을 차단합니다."
+              ]
+            },
+            {
+              h: "3. 로컬 처리 및 암호화",
+              p: [
+                "탐색, 썸네일, 압축, 문서 편집, 메타데이터, 중복 검사, 금고(.cfvault), 설정 백업(.fdxbak)은 모두 기기 내에서 처리됩니다."
+              ],
+              li: [
+                "데이터베이스: Android Keystore 기반 256비트 키와 SQLCipher 4.22.0으로 보호된 Room DB(foldex_secure.db).",
+                "금고 및 백업: .cfvault와 .fdxbak은 Argon2id 및 AES-256-GCM을 사용합니다. 분실한 암호나 키는 복구할 수 없습니다.",
+                "OCR 및 동적 다운로드 없음: ML Kit, Tesseract, OCR 모델 또는 동적 모듈을 포함하거나 다운로드하지 않습니다."
+              ]
+            },
+            {
+              h: "4. 앱 권한 및 목적",
+              li: [
+                "저장소(Android 12까지 READ_EXTERNAL_STORAGE, Android 10까지 WRITE_EXTERNAL_STORAGE): 내부 저장소, SD 카드, USB-OTG의 선택 파일 관리 및 백업.",
+                "에디션 차이: Google Play 버전(1.1.0-play)은 MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES, QUERY_ALL_PACKAGES를 선언하지 않습니다. Direct Full(1.1.0-direct)에만 전체 파일 및 APK/.apks 관리용으로 포함됩니다.",
+                "카메라(선택): 문서 촬영 및 순수 Java ZXing 기반 로컬 QR 페어링 전용(업로드 없음).",
+                "Bluetooth 및 로컬 Wi-Fi(선택): 기기 간 전송 중에만 사용. Android 12+에서 BLUETOOTH_SCAN은 neverForLocation을 사용하며 구 권한은 Android 11(maxSdkVersion 30)까지 적용됩니다.",
+                "연락처(선택): 전송 시 연락처를 선택하거나 로컬 .vcf 병합 시에만 요청. 권한 없는 수동 .vcf 내보내기/가져오기도 가능합니다.",
+                "생체인증(USE_BIOMETRIC): 선택적 앱 잠금(BiometricPrompt) 전용이며 생체 데이터를 읽거나 저장하지 않습니다.",
+                "알림 및 부팅(POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): 선택적 로컬 영수증/보증 알림용.",
+                "절전 방지 및 포그라운드 서비스(WAKE_LOCK, WorkManager FOREGROUND_SERVICE): 대용량 전송, 압축, 충전 중 선택적 휴지통 정리 유지.",
+                "네트워크 상태 및 멀티캐스트(INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): 연결 확인, 로컬 IP 표시, 선택적 SSDP 기능."
+              ],
+              p: [
+                "Foldex는 SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE, RECORD_AUDIO를 요청하지 않습니다."
+              ]
+            },
+            {
+              h: "5. 로컬 진단 및 오류 로그",
+              p: [
+                "로그는 앱 비공개 영역(filesDir/diagnostics/foldex_diag.jsonl, 최대 5 MB / 500개)에만 저장되며 자동 업로드되지 않습니다. 수동 공유 전 비밀번호, PIN, 토큰, 비밀키, 인증 헤더 및 금고 경로는 가려집니다."
+              ]
+            },
+            {
+              h: "6. 임시 캐시 및 삭제",
+              p: [
+                "임시 캐시는 비공개 캐시 폴더에 유지되며 APK 아이콘 추출 파일은 읽기 후 삭제됩니다. 앱 내 삭제, Android 저장공간 삭제 또는 앱 제거로 모든 데이터를 지울 수 있습니다."
+              ]
+            },
+            {
+              h: "7. 오픈소스 라이브러리",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle, SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. 아동 개인정보",
+              p: [
+                "Foldex는 일반 유틸리티 앱이며 아동의 개인정보를 고의로 수집하지 않습니다."
+              ]
+            },
+            {
+              h: "9. 방침 변경",
+              p: [
+                "기능 또는 데이터 처리 변경 시 본 페이지와 시행일을 갱신하고 앱 정보 화면에서 연결합니다."
+              ]
+            },
+            {
+              h: "10. 문의",
+              p: [
+                "개인정보 문의: motlak (motlak93397@gmail.com)"
+              ]
+            }
+          ]
+        },
+
+        nl: {
+          dir: "ltr",
+          langLabel: "Taal",
+          title: "Privacybeleid voor Foldex",
+          effective: "Ingangsdatum: 29 december 2026",
+          devLabel: "Ontwikkelaar: motlak",
+          contactLabel: "Contact:",
+          footer: "Foldex — Offline bestandsbeheerder & documenttoolkit",
+          sections: [
+            {
+              h: "1. Overzicht",
+              p: [
+                "Foldex (pakket: motlak.foldex) is een offline-first bestandsbeheerder, mediabrowser en documenttoolkit van motlak. Bestanden, documenten, notities, kluizen, instellingen en logboeken blijven lokaal op uw apparaat. Foldex toont geen advertenties, bevat geen externe tracking-, analyse-, Firebase- of crash-SDK's, vereist geen account en verzamelt, verkoopt of verhuurt geen persoonsgegevens."
+              ]
+            },
+            {
+              h: "2. Offline-ontwerp & optioneel netwerkgebruik",
+              p: [
+                "De algemene offline-schakelaar staat standaard aan. Alle 7 optionele netwerkmodules (Webconsole, LAN-radar, SMB/SFTP/WebDAV, Downloader, Cast/DLNA, LAN-scanner, Delta-sync) blijven uit totdat u ze inschakelt."
+              ],
+              li: [
+                "Lokale overdracht tussen telefoons (wifi / bluetooth / QR): Alleen actief in een handmatige sessie met eenmalige AES-256-GCM-versleuteling en sluit automatisch bij afsluiten.",
+                "Externe verbindingen: Handmatige serververbindingen, URL-downloads, Google Play of delen verlopen rechtstreeks met die bestemming onder haar eigen privacybeleid.",
+                "Geïsoleerde HTML-weergave: WebView schakelt bestands-/contenttoegang uit en blokkeert externe verzoeken."
+              ]
+            },
+            {
+              h: "3. Lokale verwerking & versleuteling",
+              p: [
+                "Bladeren, miniaturen, compressie, documentbewerking, metadata, duplicaten, kluizen (.cfvault) en back-ups (.fdxbak) draaien lokaal."
+              ],
+              li: [
+                "Database: Versleutelde Room-database (foldex_secure.db) met SQLCipher 4.22.0 en een 256-bit Android Keystore-sleutel.",
+                "Draagbare kluizen & back-ups: .cfvault en .fdxbak gebruiken Argon2id en AES-256-GCM. Verloren wachtwoorden of sleutels zijn niet herstelbaar.",
+                "Geen OCR of dynamische downloads: Geen ML Kit, Tesseract of OCR-modellen aanwezig of gedownload."
+              ]
+            },
+            {
+              h: "4. Machtigingen & doel",
+              li: [
+                "Opslag (READ_EXTERNAL_STORAGE t/m Android 12; WRITE_EXTERNAL_STORAGE t/m Android 10): Gekozen bestanden beheren en back-uppen op intern geheugen, SD-kaart of USB-OTG.",
+                "Versieverschil: Google Play (1.1.0-play) verklaart GEEN MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES of QUERY_ALL_PACKAGES. Alleen Direct Full (1.1.0-direct) gebruikt ze voor volledige toegang en APK/.apks-beheer.",
+                "Camera (optioneel): Alleen voor documentopname of lokale QR-koppeling via puur Java ZXing, zonder uploads.",
+                "Bluetooth & lokale wifi (optioneel): Alleen tijdens overdracht tussen apparaten. Vanaf Android 12 heeft BLUETOOTH_SCAN neverForLocation; oude rechten gelden t/m Android 11 (maxSdkVersion 30).",
+                "Contacten (optioneel): Alleen bij selectie van contacten of .vcf-samenvoeging; handmatige .vcf werkt zonder toestemming.",
+                "Biometrie (USE_BIOMETRIC): Optionele app-vergrendeling via BiometricPrompt zonder opslag van biometrische gegevens.",
+                "Meldingen & opstart (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Optionele lokale herinneringen.",
+                "Wake Lock & voorgrondservice (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Voorkomt onderbreking bij grote overdrachten, archieven of optioneel opladen-onderhoud.",
+                "Netwerkstatus & multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Verbindingscontrole, lokaal IP en optionele SSDP-functies."
+              ],
+              p: [
+                "Foldex vraagt niet om SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE of RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Lokale diagnoselogs",
+              p: [
+                "Logs staan privé op het apparaat (filesDir/diagnostics/foldex_diag.jsonl, max. 5 MB / 500 items) en worden nooit automatisch geüpload. Gevoelige velden (wachtwoorden, pincodes, tokens, geheimen, auth-headers, kluispaden) worden vóór handmatig delen gemaskeerd."
+              ]
+            },
+            {
+              h: "6. Tijdelijke cache & verwijdering",
+              p: [
+                "Tijdelijke caches blijven privé (APK-pictogrammen worden na lezen gewist). U kunt gegevens verwijderen in de app, via Android Opslag wissen of door te verwijderen."
+              ]
+            },
+            {
+              h: "7. Open-sourcebibliotheken",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle en SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Privacy van kinderen",
+              p: [
+                "Foldex is een algemene app en verzamelt niet bewust persoonsgegevens van kinderen."
+              ]
+            },
+            {
+              h: "9. Wijzigingen",
+              p: [
+                "Toekomstige aanpassingen worden hier met nieuwe ingangsdatum bijgewerkt en vanuit Over in de app gelinkt."
+              ]
+            },
+            {
+              h: "10. Contact",
+              p: [
+                "Neem voor privacyvragen contact op met motlak via motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        pl: {
+          dir: "ltr",
+          langLabel: "Język",
+          title: "Polityka prywatności Foldex",
+          effective: "Data obowiązywania: 29 grudnia 2026",
+          devLabel: "Deweloper: motlak",
+          contactLabel: "Kontakt:",
+          footer: "Foldex — Menedżer plików i dokumentów offline",
+          sections: [
+            {
+              h: "1. Przegląd",
+              p: [
+                "Foldex (pakiet: motlak.foldex) to działający lokalnie menedżer plików, przeglądarka multimediów i zestaw narzędzi do dokumentów autorstwa motlak. Pliki, dokumenty, notatki, skarbiec, ustawienia i logi pozostają na urządzeniu. Aplikacja nie wyświetla reklam, nie zawiera zewnętrznych SDK śledzących, analitycznych, Firebase ani raportowania awarii, nie wymaga konta i nie zbiera, nie sprzedaje ani nie wynajmuje danych osobowych."
+              ]
+            },
+            {
+              h: "2. Tryb offline i opcjonalna sieć",
+              p: [
+                "Główny wyłącznik sieci jest domyślnie włączony. Wszystkie 7 opcjonalnych modułów sieciowych (Konsola Web, Radar LAN, SMB/SFTP/WebDAV, Pobieracz, Cast/DLNA, Skaner LAN, Sync Delta) pozostają wyłączone, dopóki ich nie uruchomisz."
+              ],
+              li: [
+                "Lokalny transfer telefon–telefon (Wi-Fi / Bluetooth / QR): Działa wyłącznie w ręcznej sesji z jednorazowym szyfrowaniem AES-256-GCM i zamyka się po zakończeniu.",
+                "Połączenia zewnętrzne: Ręczne połączenia z serwerami, pobieranie z URL, Google Play lub udostępnianie odbywają się bezpośrednio z wybranym celem według jego polityki.",
+                "Izolowany podgląd HTML: WebView wyłącza dostęp do plików/treści i blokuje żądania zewnętrzne."
+              ]
+            },
+            {
+              h: "3. Przetwarzanie lokalne i szyfrowanie",
+              p: [
+                "Przeglądanie, miniatury, kompresja, edycja dokumentów, metadane, duplikaty, skarbce (.cfvault) i kopie ustawień (.fdxbak) działają lokalnie."
+              ],
+              li: [
+                "Baza danych: Zaszyfrowana baza Room (foldex_secure.db) z SQLCipher 4.22.0 i 256-bitowym kluczem Android Keystore.",
+                "Przenośne skarbce i kopie: .cfvault i .fdxbak wykorzystują Argon2id i AES-256-GCM. Utraconych haseł nie można odzyskać.",
+                "Brak OCR i pobierania na żądanie: Nie zawiera ani nie pobiera ML Kit, Tesseract ani modeli OCR."
+              ]
+            },
+            {
+              h: "4. Uprawnienia i cel",
+              li: [
+                "Pamięć (READ_EXTERNAL_STORAGE do Androida 12; WRITE_EXTERNAL_STORAGE do Androida 10): Zarządzanie i kopie wybranych plików w pamięci wewnętrznej, na karcie SD lub USB-OTG.",
+                "Różnica wersji: Wydanie Google Play (1.1.0-play) NIE deklaruje MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES ani QUERY_ALL_PACKAGES. Tylko Direct Full (1.1.0-direct) deklaruje je dla pełnego dostępu i obsługi APK/.apks.",
+                "Aparat (opcjonalny): Tylko do zdjęć dokumentów lub lokalnego skanowania QR przez czysto Javowe ZXing, bez wysyłania.",
+                "Bluetooth i lokalne Wi-Fi (opcjonalne): Tylko podczas transferu między telefonami. Na Androidzie 12+ BLUETOOTH_SCAN ma flagę neverForLocation; starsze uprawnienia obowiązują do Androida 11 (maxSdkVersion 30).",
+                "Kontakty (opcjonalne): Tylko przy wyborze kontaktów w transferze lub łączeniu pliku .vcf; dostępny ręczny eksport/import .vcf bez uprawnienia.",
+                "Biometria (USE_BIOMETRIC): Opcjonalna blokada przez BiometricPrompt bez odczytu i zapisu danych biometrycznych.",
+                "Powiadomienia i uruchamianie (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Opcjonalne lokalne przypomnienia.",
+                "Wake Lock i usługa pierwszego planu (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Zapobiega przerwaniu dużych transferów, archiwów lub czyszczenia kosza podczas ładowania.",
+                "Stan sieci i multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Sprawdzanie połączenia, lokalne IP i opcjonalne funkcje SSDP."
+              ],
+              p: [
+                "Foldex nie wymaga SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE ani RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Lokalne logi diagnostyczne",
+              p: [
+                "Logi przechowywane są prywatnie (filesDir/diagnostics/foldex_diag.jsonl, maks. 5 MB / 500 wpisów) i nigdy nie są wysyłane automatycznie. Wrażliwe pola (hasła, PIN, tokeny, sekrety, nagłówki auth, ścieżki skarbca) są maskowane przed ręcznym udostępnieniem."
+              ]
+            },
+            {
+              h: "6. Pamięć podręczna i usuwanie",
+              p: [
+                "Pliki tymczasowe pozostają w prywatnym cache (ikony APK usuwane są po odczycie). Dane możesz usunąć w aplikacji, czyszcząc dane w Androidzie lub odinstalowując Foldex."
+              ]
+            },
+            {
+              h: "7. Biblioteki open source",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle i SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Prywatność dzieci",
+              p: [
+                "Foldex to narzędzie ogólnego przeznaczenia i świadomie nie gromadzi danych osobowych dzieci."
+              ]
+            },
+            {
+              h: "9. Zmiany polityki",
+              p: [
+                "Zmiany funkcji lub przetwarzania danych zostaną opublikowane tutaj z nową datą i podlinkowane z sekcji O aplikacji."
+              ]
+            },
+            {
+              h: "10. Kontakt",
+              p: [
+                "Pytania dotyczące prywatności kieruj do motlak: motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        "pt-BR": {
+          dir: "ltr",
+          langLabel: "Idioma",
+          title: "Política de Privacidade do Foldex",
+          effective: "Data de vigência: 29 de dezembro de 2026",
+          devLabel: "Desenvolvedor: motlak",
+          contactLabel: "Contato:",
+          footer: "Foldex — Gerenciador de arquivos e documentos offline",
+          sections: [
+            {
+              h: "1. Visão geral",
+              p: [
+                "Foldex (pacote: motlak.foldex) é um gerenciador de arquivos, navegador de mídia e kit de documentos offline-first desenvolvido por motlak. Seus arquivos, documentos, notas, cofre, ajustes e logs permanecem no dispositivo. O app não exibe anúncios, não inclui rastreadores, análises, Firebase ou SDKs automáticos de falhas de terceiros, não exige conta e não coleta, vende ou aluga dados pessoais."
+              ]
+            },
+            {
+              h: "2. Arquitetura offline e rede opcional",
+              p: [
+                "A chave geral offline fica ativada por padrão. Todos os 7 módulos opcionais de rede (Console Web, Radar LAN, SMB/SFTP/WebDAV, Downloader, Cast/DLNA, Scanner LAN e Sync Delta) permanecem desligados até você ativá-los."
+              ],
+              li: [
+                "Transferência local entre celulares (Wi-Fi / Bluetooth / QR): Funciona apenas em sessão manual com criptografia AES-256-GCM de uso único e é encerrada ao finalizar.",
+                "Conexões externas: Conexões manuais a servidores, downloads por URL, Google Play ou compartilhamento vão direto ao destino sob sua própria política.",
+                "Prévia HTML isolada: O WebView desativa acesso a arquivos/conteúdo e bloqueia requisições externas."
+              ]
+            },
+            {
+              h: "3. Processamento local e criptografia",
+              p: [
+                "Navegação, miniaturas, compactação, edição de documentos, metadados, duplicatas, cofres (.cfvault) e backups (.fdxbak) ocorrem localmente."
+              ],
+              li: [
+                "Banco de dados: Room criptografado (foldex_secure.db) com SQLCipher 4.22.0 e chave de 256 bits no Android Keystore.",
+                "Cofres e backups portáteis: .cfvault e .fdxbak usam Argon2id e AES-256-GCM. Chaves perdidas não podem ser recuperadas.",
+                "Sem OCR nem downloads sob demanda: Não inclui nem baixa ML Kit, Tesseract ou modelos OCR."
+              ]
+            },
+            {
+              h: "4. Permissões e finalidade",
+              li: [
+                "Armazenamento (READ_EXTERNAL_STORAGE até Android 12; WRITE_EXTERNAL_STORAGE até Android 10): Gerenciar e fazer backup de arquivos escolhidos na memória interna, SD ou USB-OTG.",
+                "Diferença entre edições: A edição Google Play (1.1.0-play) NÃO declara MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES ou QUERY_ALL_PACKAGES. Apenas Direct Full (1.1.0-direct) os declara para acesso total e gestão/instalação de APK/.apks.",
+                "Câmera (opcional): Apenas para captura de documentos ou leitura QR local com ZXing em Java puro, sem envios.",
+                "Bluetooth e Wi-Fi local (opcionais): Somente durante transferência local. No Android 12+, BLUETOOTH_SCAN usa neverForLocation; permissões antigas valem até Android 11 (maxSdkVersion 30).",
+                "Contatos (opcionais): Somente ao selecionar Contatos na transferência ou mesclar .vcf local; opção manual .vcf funciona sem permissão.",
+                "Biometria (USE_BIOMETRIC): Bloqueio opcional via BiometricPrompt sem ler ou armazenar dados biométricos.",
+                "Notificações e boot (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Lembretes locais opcionais de recibos/garantias.",
+                "Wake Lock e serviço em primeiro plano (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Evita interrupção em transferências grandes, arquivos ou limpeza opcional ao carregar.",
+                "Estado da rede e multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Verificação de conexão, IP local e recursos SSDP opcionais."
+              ],
+              p: [
+                "O Foldex não solicita SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE ou RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Logs locais de diagnóstico",
+              p: [
+                "Os logs ficam no armazenamento privado (filesDir/diagnostics/foldex_diag.jsonl, máx. 5 MB / 500 registros) e nunca são enviados automaticamente. Campos sensíveis (senhas, PINs, tokens, segredos, cabeçalhos auth e caminhos de cofre) são ocultados antes do compartilhamento manual."
+              ]
+            },
+            {
+              h: "6. Cache temporário e exclusão",
+              p: [
+                "Caches ficam na pasta privada (ícones APK temporários são excluídos após leitura). Você pode apagar tudo pelo app, Limpar Armazenamento do Android ou desinstalando o Foldex."
+              ]
+            },
+            {
+              h: "7. Bibliotecas open source",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle e SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Privacidade infantil",
+              p: [
+                "Foldex é um utilitário geral e não coleta intencionalmente dados pessoais de crianças."
+              ]
+            },
+            {
+              h: "9. Alterações nesta política",
+              p: [
+                "Mudanças futuras atualizarão esta página e sua data de vigência, com link na seção Sobre."
+              ]
+            },
+            {
+              h: "10. Contato",
+              p: [
+                "Dúvidas sobre privacidade: motlak — motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        ru: {
+          dir: "ltr",
+          langLabel: "Язык",
+          title: "Политика конфиденциальности Foldex",
+          effective: "Дата вступления в силу: 29 декабря 2026 г.",
+          devLabel: "Разработчик: motlak",
+          contactLabel: "Контакт:",
+          footer: "Foldex — локальный файловый менеджер и работа с документами",
+          sections: [
+            {
+              h: "1. Обзор",
+              p: [
+                "Foldex (пакет: motlak.foldex) — автономный файловый менеджер, медиабраузер и набор инструментов для документов от motlak. Файлы, документы, заметки, хранилище, настройки и журналы остаются на вашем устройстве. Приложение не показывает рекламу, не содержит сторонних трекеров, аналитики, Firebase или SDK автоматической отправки сбоев, не требует аккаунта и не собирает, не продаёт и не сдаёт в аренду личные данные."
+              ]
+            },
+            {
+              h: "2. Офлайн-архитектура и опциональная сеть",
+              p: [
+                "Главный выключатель сети включён по умолчанию. Все 7 необязательных сетевых модулей (Веб-консоль, LAN-радар, SMB/SFTP/WebDAV, Загрузчик, Cast/DLNA, LAN-сканер, Дельта-синхронизация) отключены до ручного включения."
+              ],
+              li: [
+                "Локальная передача между телефонами (Wi-Fi / Bluetooth / QR): Работает только в ручной сессии с одноразовым шифрованием AES-256-GCM и закрывается по завершении.",
+                "Внешние соединения: Ручные подключения к серверам, загрузки по URL, Google Play и отправка в другие приложения выполняются напрямую с выбранным сервисом по его правилам.",
+                "Изолированный HTML-просмотр: WebView отключает доступ к файлам/контенту и блокирует внешние запросы."
+              ]
+            },
+            {
+              h: "3. Локальная обработка и шифрование",
+              p: [
+                "Просмотр, миниатюры, архивы, редактирование документов, метаданные, поиск дубликатов, сейфы (.cfvault) и резервные копии (.fdxbak) выполняются локально."
+              ],
+              li: [
+                "База данных: Зашифрованная база Room (foldex_secure.db) с SQLCipher 4.22.0 и 256-битным ключом Android Keystore.",
+                "Переносимые сейфы и копии: .cfvault и .fdxbak используют Argon2id и AES-256-GCM. Утерянные пароли и ключи восстановить невозможно.",
+                "Без OCR и дозагрузки модулей: ML Kit, Tesseract и OCR-модели не встроены и не загружаются."
+              ]
+            },
+            {
+              h: "4. Разрешения и назначение",
+              li: [
+                "Хранилище (READ_EXTERNAL_STORAGE до Android 12; WRITE_EXTERNAL_STORAGE до Android 10): Управление и резервное копирование выбранных файлов (внутренняя память, SD, USB-OTG).",
+                "Различие изданий: Версия Google Play (1.1.0-play) НЕ запрашивает MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES и QUERY_ALL_PACKAGES. Только Direct Full (1.1.0-direct) объявляет их для полного доступа и работы с APK/.apks.",
+                "Камера (опционально): Только для съёмки документов или локального сканирования QR (чистый Java ZXing), без загрузки в сеть.",
+                "Bluetooth и локальный Wi-Fi (опционально): Только во время передачи между телефонами. В Android 12+ BLUETOOTH_SCAN имеет флаг neverForLocation; старые права действуют до Android 11 (maxSdkVersion 30).",
+                "Контакты (опционально): Только при выборе контактов в передаче или объединении .vcf; ручной экспорт/импорт .vcf работает без разрешения.",
+                "Биометрия (USE_BIOMETRIC): Необязательная блокировка через BiometricPrompt без чтения или хранения биометрических данных.",
+                "Уведомления и запуск (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Необязательные локальные напоминания о чеках и гарантии.",
+                "Wake Lock и фоновый сервис (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Предотвращает прерывание крупных передач, архивов и необязательной очистки корзины при зарядке.",
+                "Статус сети и multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Проверка связи, локальный IP и опциональные функции SSDP."
+              ],
+              p: [
+                "Foldex не запрашивает SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE и RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Локальные журналы диагностики",
+              p: [
+                "Журналы хранятся в закрытом каталоге (filesDir/diagnostics/foldex_diag.jsonl, макс. 5 МБ / 500 записей) и никогда не отправляются автоматически. Перед ручной отправкой скрываются чувствительные данные (пароли, PIN, токены, секреты, заголовки auth, пути хранилища)."
+              ]
+            },
+            {
+              h: "6. Временный кэш и удаление",
+              p: [
+                "Временные файлы остаются в личном кэше (временные иконки APK удаляются после чтения). Данные можно удалить в приложении, через очистку памяти Android или удалением Foldex."
+              ]
+            },
+            {
+              h: "7. Библиотеки с открытым кодом",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle и SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Конфиденциальность детей",
+              p: [
+                "Foldex — универсальная утилита и сознательно не собирает персональные данные детей."
+              ]
+            },
+            {
+              h: "9. Изменения политики",
+              p: [
+                "При изменении функций страница и дата вступления в силу будут обновлены и доступны из раздела «О приложении»."
+              ]
+            },
+            {
+              h: "10. Контакты",
+              p: [
+                "По вопросам конфиденциальности пишите motlak: motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        tr: {
+          dir: "ltr",
+          langLabel: "Dil",
+          title: "Foldex Gizlilik Politikası",
+          effective: "Yürürlük Tarihi: 29 Aralık 2026",
+          devLabel: "Geliştirici: motlak",
+          contactLabel: "İletişim:",
+          footer: "Foldex — Çevrimdışı dosya yöneticisi ve belge araçları",
+          sections: [
+            {
+              h: "1. Genel Bakış",
+              p: [
+                "Foldex (paket: motlak.foldex), motlak tarafından geliştirilen çevrimdışı öncelikli bir dosya yöneticisi, medya tarayıcısı ve belge araç setidir. Dosyalarınız, belgeleriniz, notlarınız, kasa verileriniz, ayarlarınız ve günlükleriniz cihazınızda kalır. Reklam göstermez, üçüncü taraf takip, analiz, Firebase veya otomatik çökme SDK'sı içermez, hesap gerektirmez ve kişisel verileri toplamaz, satmaz veya kiralamaz."
+              ]
+            },
+            {
+              h: "2. Çevrimdışı Yapı ve İsteğe Bağlı Ağ",
+              p: [
+                "Ana çevrimdışı kesici varsayılan olarak açıktır. 7 isteğe bağlı ağ modülü (Web Konsolu, LAN Radarı, SMB/SFTP/WebDAV, İndirici, Cast/DLNA, LAN Tarayıcı, Delta Eşitleme) siz açana kadar kapalı kalır."
+              ],
+              li: [
+                "Yerel Telefondan Telefona Aktarım (Wi-Fi / Bluetooth / QR): Yalnızca kullanıcı tarafından başlatılan oturumlarda tek kullanımlık AES-256-GCM şifrelemeyle çalışır ve bitince kapanır.",
+                "Harici Bağlantılar: Manuel sunucu bağlantıları, URL indirmeleri, Google Play veya başka uygulamalara paylaşımlar geliştirici sunucularından geçmeden doğrudan ilgili hedefle yapılır.",
+                "Yalıtılmış HTML Önizleme: WebView dosya/içerik erişimini kapatır ve dış istekleri engeller."
+              ]
+            },
+            {
+              h: "3. Yerel İşleme ve Şifreleme",
+              p: [
+                "Göz atma, küçük resimler, sıkıştırma, belge düzenleme, meta veriler, kopya taraması, kasa (.cfvault) ve yedekler (.fdxbak) yerelde çalışır."
+              ],
+              li: [
+                "Veritabanı: SQLCipher 4.22.0 ve Android Keystore 256-bit anahtarla korunan şifreli Room veritabanı (foldex_secure.db).",
+                "Taşınabilir Kasalar ve Yedekler: .cfvault ve .fdxbak, Argon2id ve AES-256-GCM kullanır. Kaybedilen şifre veya anahtarlar kurtarılamaz.",
+                "OCR veya İstek Üzerine İndirme Yok: ML Kit, Tesseract veya OCR modelleri içermez ya da indirmez."
+              ]
+            },
+            {
+              h: "4. İzinler ve Amaçları",
+              li: [
+                "Depolama (Android 12'ye kadar READ_EXTERNAL_STORAGE; Android 10'a kadar WRITE_EXTERNAL_STORAGE): Dahili depolama, SD kart veya USB-OTG'de seçili dosyaları yönetmek ve yedeklemek.",
+                "Sürüm Farkı: Google Play sürümü (1.1.0-play) MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES veya QUERY_ALL_PACKAGES bildirmez. Yalnızca Direct Full (1.1.0-direct) tam erişim ve APK/.apks işlemleri için kullanır.",
+                "Kamera (isteğe bağlı): Sadece belge çekimi veya saf Java ZXing ile yerel QR eşleştirme içindir; yükleme yapılmaz.",
+                "Bluetooth ve Yerel Wi-Fi (isteğe bağlı): Yalnızca telefonlar arası aktarımda. Android 12+ üzerinde BLUETOOTH_SCAN neverForLocation içerir; eski izinler Android 11 (maxSdkVersion 30) ile sınırlıdır.",
+                "Kişiler (isteğe bağlı): Sadece aktarımda Kişiler seçilirse veya .vcf birleştirilirse istenir; manuel .vcf izinsiz çalışır.",
+                "Biyometri (USE_BIOMETRIC): İsteğe bağlı BiometricPrompt kilidi; biyometrik veri okunmaz veya saklanmaz.",
+                "Bildirimler ve Başlangıç (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): İsteğe bağlı yerel garanti/fiş hatırlatmaları.",
+                "Wake Lock ve Ön Plan Hizmeti (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Büyük aktarımların, arşivlerin veya şarjdayken isteğe bağlı çöp temizliğinin kesilmesini önler.",
+                "Ağ Durumu ve Multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Bağlantı kontrolü, yerel IP ve isteğe bağlı SSDP özellikleri."
+              ],
+              p: [
+                "Foldex; SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE veya RECORD_AUDIO istemez."
+              ]
+            },
+            {
+              h: "5. Yerel Tanılama Günlükleri",
+              p: [
+                "Günlükler özel alanda (filesDir/diagnostics/foldex_diag.jsonl, en fazla 5 MB / 500 kayıt) tutulur ve otomatik yüklenmez. Manuel paylaşım öncesi hassas alanlar (şifre, PIN, token, gizli anahtar, auth başlığı, kasa yolu) maskelenir."
+              ]
+            },
+            {
+              h: "6. Geçici Önbellek ve Silme",
+              p: [
+                "Önbellekler özel klasörde kalır (geçici APK simgeleri okuma sonrası silinir). Uygulama içinden, Android Depolamayı Temizle ile veya kaldırarak tüm verileri silebilirsiniz."
+              ]
+            },
+            {
+              h: "7. Açık Kaynak Kütüphaneler",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle ve SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Çocukların Gizliliği",
+              p: [
+                "Foldex genel amaçlı bir araçtır ve çocuklardan bilerek kişisel veri toplamaz."
+              ]
+            },
+            {
+              h: "9. Politika Değişiklikleri",
+              p: [
+                "Özellik veya veri uygulamaları değişirse bu sayfa ve yürürlük tarihi güncellenerek Hakkında bölümünden bağlanacaktır."
+              ]
+            },
+            {
+              h: "10. İletişim",
+              p: [
+                "Gizlilik soruları için motlak ile iletişime geçin: motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        uk: {
+          dir: "ltr",
+          langLabel: "Мова",
+          title: "Політика конфіденційності Foldex",
+          effective: "Дата набрання чинності: 29 грудня 2026 р.",
+          devLabel: "Розробник: motlak",
+          contactLabel: "Контакт:",
+          footer: "Foldex — офлайн-менеджер файлів і документів",
+          sections: [
+            {
+              h: "1. Огляд",
+              p: [
+                "Foldex (пакет: motlak.foldex) — автономний файловий менеджер, медіаоглядач і набір інструментів для документів від motlak. Файли, документи, нотатки, сховище, налаштування та журнали залишаються на вашому пристрої. Застосунок не показує рекламу, не містить сторонніх трекерів, аналітики, Firebase чи автоматичних SDK збоїв, не вимагає облікового запису та не збирає, не продає й не здає в оренду персональні дані."
+              ]
+            },
+            {
+              h: "2. Офлайн-архітектура та додаткова мережа",
+              p: [
+                "Головний вимикач мережі увімкнений за замовчуванням. Усі 7 додаткових мережевих модулів (Вебконсоль, LAN-радар, SMB/SFTP/WebDAV, Завантажувач, Cast/DLNA, LAN-сканер, Дельта-синхронізація) вимкнені, доки ви їх не активуєте."
+              ],
+              li: [
+                "Локальне передавання між телефонами (Wi-Fi / Bluetooth / QR): Лише у ручній сесії з одноразовим шифруванням AES-256-GCM; закривається після завершення.",
+                "Зовнішні з'єднання: Ручні сервери, URL-завантаження, Google Play або надсилання іншим застосункам відбуваються напряму з обраною стороною за її правилами.",
+                "Ізольований HTML-перегляд: WebView вимикає доступ до файлів/вмісту та блокує зовнішні запити."
+              ]
+            },
+            {
+              h: "3. Локальна обробка та шифрування",
+              p: [
+                "Перегляд, мініатюри, архівація, редагування документів, метадані, пошук дублікатів, сейфи (.cfvault) і резервні копії (.fdxbak) виконуються локально."
+              ],
+              li: [
+                "База даних: Зашифрована база Room (foldex_secure.db) із SQLCipher 4.22.0 та 256-бітним ключем Android Keystore.",
+                "Переносні сховища та копії: .cfvault і .fdxbak використовують Argon2id і AES-256-GCM. Втрачені паролі чи ключі неможливо відновити.",
+                "Без OCR і дозавантажень: ML Kit, Tesseract та OCR-моделі не включені й не завантажуються."
+              ]
+            },
+            {
+              h: "4. Дозволи та мета",
+              li: [
+                "Сховище (READ_EXTERNAL_STORAGE до Android 12; WRITE_EXTERNAL_STORAGE до Android 10): Керування та резервування вибраних файлів (внутрішня пам'ять, SD, USB-OTG).",
+                "Різниця видань: Версія Google Play (1.1.0-play) НЕ декларує MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES або QUERY_ALL_PACKAGES. Лише Direct Full (1.1.0-direct) використовує їх для повного доступу та роботи з APK/.apks.",
+                "Камера (необов'язково): Лише для зйомки документів або локального QR-сканування (чистий Java ZXing), без завантаження в мережу.",
+                "Bluetooth і локальний Wi-Fi (необов'язково): Лише під час передавання між телефонами. На Android 12+ BLUETOOTH_SCAN має neverForLocation; старі права діють до Android 11 (maxSdkVersion 30).",
+                "Контакти (необов'язково): Лише при виборі контактів у передаванні або об'єднанні .vcf; ручний .vcf працює без дозволу.",
+                "Біометрія (USE_BIOMETRIC): Необов'язкове блокування через BiometricPrompt без читання чи збереження біометричних даних.",
+                "Сповіщення та запуск (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): Необов'язкові локальні нагадування.",
+                "Wake Lock і фоновий сервіс (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): Захист великих передач, архівів та опціонального очищення під час зарядки.",
+                "Стан мережі та multicast (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): Перевірка з'єднання, локальний IP та опціональні функції SSDP."
+              ],
+              p: [
+                "Foldex не вимагає SYSTEM_ALERT_WINDOW, BIND_VPN_SERVICE, BIND_ACCESSIBILITY_SERVICE або RECORD_AUDIO."
+              ]
+            },
+            {
+              h: "5. Локальні журнали діагностики",
+              p: [
+                "Журнали зберігаються приватно (filesDir/diagnostics/foldex_diag.jsonl, макс. 5 МБ / 500 записів) і ніколи не завантажуються автоматично. Чутливі поля (паролі, PIN, токени, секрети, заголовки auth, шляхи сховища) маскуються перед ручним поширенням."
+              ]
+            },
+            {
+              h: "6. Тимчасовий кеш і видалення",
+              p: [
+                "Кеш лишається у приватній теці (тимчасові значки APK видаляються після читання). Усі дані можна стерти в застосунку, очистивши пам'ять Android або видаливши Foldex."
+              ]
+            },
+            {
+              h: "7. Бібліотеки з відкритим кодом",
+              p: [
+                "Jetpack Compose, AndroidX, Room, WorkManager, DataStore, ExifInterface, DocumentFile, Navigation Compose, Media3, Kotlin Coroutines & Serialization, Apache Commons Compress, ZXing Core, BouncyCastle і SQLCipher for Android."
+              ]
+            },
+            {
+              h: "8. Конфіденційність дітей",
+              p: [
+                "Foldex є загальним інструментом і свідомо не збирає особисті дані дітей."
+              ]
+            },
+            {
+              h: "9. Зміни",
+              p: [
+                "Зміни функцій оновлюватимуться на цій сторінці з новою датою та посиланням із розділу Про застосунок."
+              ]
+            },
+            {
+              h: "10. Контакти",
+              p: [
+                "Із запитаннями звертайтеся до motlak: motlak93397@gmail.com."
+              ]
+            }
+          ]
+        },
+
+        ur: {
+          dir: "rtl",
+          langLabel: "زبان",
+          title: "Foldex کی رازداری کی پالیسی",
+          effective: "نفاذ کی تاریخ: 29 دسمبر 2026",
+          devLabel: "ڈویلپر: motlak",
+          contactLabel: "رابطہ:",
+          footer: "Foldex — آف لائن فائل مینیجر اور دستاویزی ٹول کٹ",
+          sections: [
+            {
+              h: "1. جائزہ",
+              p: [
+                "Foldex (پیکیج: motlak.foldex) ایک آف لائن فرسٹ فائل مینیجر، میڈیا براؤزر اور دستاویزی ٹول کٹ ہے جسے motlak نے تیار کیا ہے۔ آپ کی فائلیں، دستاویزات، نوٹس، والٹ ڈیٹا، سیٹنگز اور لاگز صرف آپ کے ڈیوائس پر رہتے ہیں۔ اس میں کوئی اشتہارات، تھرڈ پارٹی ٹریکرز، اینالیٹکس، Firebase یا خودکار کریش SDK نہیں ہے، اکاؤنٹ کی ضرورت نہیں، اور ذاتی ڈیٹا اکٹھا، فروخت یا کرائے پر نہیں دیا جاتا۔"
+              ]
+            },
+            {
+              h: "2. آف لائن ڈھانچہ اور اختیاری نیٹ ورک",
+              p: [
+                "مرکزی آف لائن سوئچ پہلے سے فعال رہتا ہے۔ ساتوں اختیاری نیٹ ورک ماڈیولز (ویب کنسول، LAN ریڈار، SMB/SFTP/WebDAV، ڈاؤن لوڈر، Cast/DLNA، LAN اسکینر، ڈیلٹا سنک) آپ کے آن کرنے تک بند رہتے ہیں۔"
+              ],
+              li: [
+                "مقامی فون ٹو فون ٹرانسفر (وائی فائی / بلوٹوتھ / QR): صرف صارف کے شروع کردہ سیشن میں یک بارگی AES-256-GCM انکرپشن کے ساتھ چلتا ہے اور مکمل ہونے پر بند ہو جاتا ہے۔",
+                "بیرونی روابط: دستی سرور کنکشن، URL ڈاؤن لوڈ، Google Play یا دیگر ایپس کے ساتھ شیئرنگ ڈویلپر سرور کے بغیر براہ راست اسی منزل کی پالیسی کے تحت ہوتی ہے۔",
+                "محفوظ HTML پیش منظر: WebView میں فائل/مواد تک رسائی بند اور بیرونی درخواستیں مسدود رہتی ہیں۔"
+              ]
+            },
+            {
+              h: "3. مقامی پروسیسنگ اور انکرپشن",
+              p: [
+                "براؤزنگ، تھمب نیلز، کمپریشن، دستاویزات کی تدوین، میٹا ڈیٹا، ڈپلیکیٹ اسکین، والٹ (.cfvault) اور بیک اپ (.fdxbak) سب مقامی طور پر انجام پاتے ہیں۔"
+              ],
+              li: [
+                "ڈیٹا بیس: SQLCipher 4.22.0 اور Android Keystore کی 256-بٹ کلید سے محفوظ کردہ Room ڈیٹا بیس (foldex_secure.db)۔",
+                "پورٹیبل والٹ اور بیک اپ: .cfvault اور .fdxbak میں Argon2id اور AES-256-GCM استعمال ہوتا ہے۔ گم شدہ پاس ورڈ یا کلیدیں بحال نہیں کی جا سکتیں۔",
+                "کوئی OCR یا ڈائنامک ڈاؤن لوڈ نہیں: ML Kit، Tesseract یا OCR ماڈلز شامل یا ڈاؤن لوڈ نہیں کیے جاتے۔"
+              ]
+            },
+            {
+              h: "4. اجازتیں اور مقصد",
+              li: [
+                "اسٹوریج (Android 12 تک READ_EXTERNAL_STORAGE؛ Android 10 تک WRITE_EXTERNAL_STORAGE): اندرونی میموری، SD کارڈ یا USB-OTG پر منتخب فائلوں کا انتظام اور بیک اپ۔",
+                "ایڈیشن کا فرق: Google Play ایڈیشن (1.1.0-play) میں MANAGE_EXTERNAL_STORAGE، REQUEST_INSTALL_PACKAGES یا QUERY_ALL_PACKAGES نہیں ہوتے۔ یہ صرف Direct Full (1.1.0-direct) میں مکمل فائل اور APK/.apks انتظام کے لیے ہیں۔",
+                "کیمرہ (اختیاری): صرف دستاویزات کی تصویر یا خالص Java ZXing سے مقامی QR پیئرنگ کے لیے؛ کوئی اپ لوڈ نہیں۔",
+                "بلوٹوتھ اور مقامی وائی فائی (اختیاری): صرف فون ٹو فون ٹرانسفر کے لیے۔ Android 12+ پر BLUETOOTH_SCAN میں neverForLocation ہے؛ پرانی اجازتیں Android 11 (maxSdkVersion 30) تک ہیں۔",
+                "رابطے (اختیاری): صرف ٹرانسفر میں رابطے منتخب کرنے یا مقامی .vcf ضم کرنے پر؛ دستی .vcf اجازت کے بغیر دستیاب ہے۔",
+                "بائیو میٹرکس (USE_BIOMETRIC): اختیاری ایپ لاک (BiometricPrompt)؛ بائیو میٹرک ڈیٹا پڑھا یا محفوظ نہیں ہوتا۔",
+                "اطلاعات اور بوٹ (POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED): اختیاری مقامی رسید اور وارنٹی یاددہانیاں۔",
+                "ویک لاک اور فورگراؤنڈ سروس (WAKE_LOCK, WorkManager FOREGROUND_SERVICE): بڑے ٹرانسفر، آرکائیوز یا چارجنگ کے دوران اختیاری صفائی جاری رکھنے کے لیے۔",
+                "نیٹ ورک کی حیثیت اور ملٹی کاسٹ (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE): کنکشن جانچ، مقامی IP اور اختیاری SSDP سہولیات۔"
+              ],
+              p: [
+                "Foldex میں SYSTEM_ALERT_WINDOW، BIND_VPN_SERVICE، BIND_ACCESSIBILITY_SERVICE یا RECORD_AUDIO طلب نہیں کیے جاتے۔"
+              ]
+            },
+            {
+              h: "5. مقامی تشخیصی لاگز",
+              p: [
+                "لاگز نجی جگہ (filesDir/diagnostics/foldex_diag.jsonl، زیادہ سے زیادہ 5 MB / 500 اندراجات) میں رہتے ہیں اور خودکار طور پر اپ لوڈ نہیں ہوتے۔ دستی شیئرنگ سے پہلے حساس معلومات (پاس ورڈ، PIN، ٹوکن، سیکریٹس، auth ہیڈرز اور والٹ پاتھ) چھپا دی جاتی ہیں۔"
+              ]
+            },
+            {
+              h: "6. عارضی کیش اور ڈیٹا حذف کرنا",
+              p: [
+                "عارضی کیش نجی فولڈر میں رہتا ہے (APK آئیکون پڑھنے کے بعد حذف ہو جاتا ہے)۔ ایپ کے اندر، Android Clear Storage یا ان انسٹال کے ذریعے تمام ڈیٹا مٹایا جا سکتا ہے۔"
+              ]
+            },
+            {
+              h: "7. اوپن سورس لائبریریاں",
+              p: [
+                "Jetpack Compose، AndroidX، Room، WorkManager، DataStore، ExifInterface، DocumentFile، Navigation Compose، Media3، Kotlin Coroutines & Serialization، Apache Commons Compress، ZXing Core، BouncyCastle اور SQLCipher for Android۔"
+              ]
+            },
+            {
+              h: "8. بچوں کی رازداری",
+              p: [
+                "Foldex ایک عام افادیت ایپ ہے اور جان بوجھ کر بچوں کا ذاتی ڈیٹا اکٹھا نہیں کرتی۔"
+              ]
+            },
+            {
+              h: "9. پالیسی میں تبدیلیاں",
+              p: [
+                "مستقبل میں تبدیلیوں کی صورت میں یہ صفحہ اور تاریخ اپ ڈیٹ ہو گی اور ایپ کے About سیکشن سے لنک رہے گی۔"
+              ]
+            },
+            {
+              h: "10. رابطہ",
+              p: [
+                "رازداری سے متعلق سوالات کے لیے motlak سے رابطہ کریں: motlak93397@gmail.com۔"
+              ]
+            }
+          ]
+        },
+
+        "zh-CN": {
+          dir: "ltr",
+          langLabel: "语言",
+          title: "Foldex 隐私政策",
+          effective: "生效日期：2026年12月29日",
+          devLabel: "开发者：motlak",
+          contactLabel: "联系方式：",
+          footer: "Foldex — 离线优先文件管理与文档工具",
+          sections: [
+            {
+              h: "1. 概述",
+              p: [
+                "Foldex（包名：motlak.foldex）是由 motlak 开发的离线优先文件管理器、媒体浏览器与文档工具。您的文件、文档、笔记、保险库内容、设置和诊断日志均仅保存在设备本地。应用不含广告、不含第三方广告/统计/Firebase/自动崩溃上报 SDK、无需账号，也不会收集、出售或出租个人数据。"
+              ]
+            },
+            {
+              h: "2. 离线架构与可选网络",
+              p: [
+                "全局离线总开关默认开启。全部 7 项可选网络模块（Web 控制台、局域网雷达、SMB/SFTP/WebDAV、下载器、Cast/DLNA、局域网扫描、增量同步）在您手动开启前均处于关闭状态。"
+              ],
+              li: [
+                "本地手机互传（Wi-Fi / 蓝牙 / QR）：仅在用户手动开启的会话中运行，采用一次性 AES-256-GCM 加密帧，结束或退出后自动关闭。",
+                "外部连接：手动连接服务器、从 URL 下载、打开 Google Play 或分享至其他应用时，数据不经开发者服务器，而是直接与目标方按其隐私条款交互。",
+                "隔离 HTML 预览：内置 WebView 禁用文件/内容访问并阻止外部网络请求。"
+              ]
+            },
+            {
+              h: "3. 本地处理与加密",
+              p: [
+                "浏览、缩略图、压缩、文档编辑、元数据检查、重复文件扫描、加密保险库（.cfvault）和设置备份（.fdxbak）均在设备本地完成。"
+              ],
+              li: [
+                "数据库：使用 SQLCipher 4.22.0 与 Android Keystore 保护的 256 位密钥加密 Room 数据库（foldex_secure.db）。",
+                "便携保险库与备份：.cfvault 与 .fdxbak 采用 Argon2id 与 AES-256-GCM 加密。密钥仅由您掌握，丢失密码无法找回。",
+                "无 OCR 与按需下载：未集成也不下载 ML Kit、Tesseract、OCR 模型或动态模块。"
+              ]
+            },
+            {
+              h: "4. 权限及用途",
+              li: [
+                "存储权限（Android 12 及以下 READ_EXTERNAL_STORAGE；Android 10 及以下 WRITE_EXTERNAL_STORAGE）：管理与备份您在内部存储、SD 卡或 USB-OTG 上选择的文件。",
+                "版本差异：Google Play 版（1.1.0-play）不声明 MANAGE_EXTERNAL_STORAGE、REQUEST_INSTALL_PACKAGES 或 QUERY_ALL_PACKAGES。仅独立 Direct Full 版（1.1.0-direct）为全部文件管理及 APK/.apks 检查、备份与安装而声明。",
+                "相机（可选）：仅用于文档拍摄或基于纯 Java ZXing 的本地 QR 配对，不上传图像。",
+                "蓝牙与本地 Wi-Fi（可选）：仅用于手机互传。Android 12+ 上 BLUETOOTH_SCAN 带有 neverForLocation 标记，不用于定位；旧版蓝牙权限仅限于 Android 11（maxSdkVersion 30）。",
+                "通讯录（可选）：仅在互传勾选通讯录或合并本地 .vcf 时请求；不授权也可手动导入/导出 .vcf。",
+                "生物识别（USE_BIOMETRIC）：仅用于可选应用锁（BiometricPrompt），不读取或存储生物特征数据。",
+                "通知与开机启动（POST_NOTIFICATIONS、RECEIVE_BOOT_COMPLETED）：可选的本地收据/保修到期提醒。",
+                "唤醒锁与前台服务（WAKE_LOCK、WorkManager FOREGROUND_SERVICE）：避免大文件传输、压缩或仅充电时的可选回收站清理被中断。",
+                "网络状态与组播（INTERNET、ACCESS_NETWORK_STATE、ACCESS_WIFI_STATE、CHANGE_WIFI_MULTICAST_STATE）：连接状态检查、本地 IP 显示及受离线开关控制的可选 SSDP 功能。"
+              ],
+              p: [
+                "Foldex 不申请 SYSTEM_ALERT_WINDOW、BIND_VPN_SERVICE、BIND_ACCESSIBILITY_SERVICE 或 RECORD_AUDIO。"
+              ]
+            },
+            {
+              h: "5. 本地诊断与崩溃日志",
+              p: [
+                "日志仅保存在应用私有目录（filesDir/diagnostics/foldex_diag.jsonl，上限 5 MB / 500 条），不会自动上传。手动分享前会遮蔽敏感字段（密码、PIN、令牌、密钥、认证头及保险库路径），分享前请自行核对。"
+              ]
+            },
+            {
+              h: "6. 临时缓存与删除",
+              p: [
+                "临时缓存保存在私有目录（APK 图标临时提取文件读取后即删）。您可在应用内删除数据、通过系统清除存储空间或卸载 Foldex 删除全部私有数据。"
+              ]
+            },
+            {
+              h: "7. 开源库",
+              p: [
+                "Jetpack Compose、AndroidX、Room、WorkManager、DataStore、ExifInterface、DocumentFile、Navigation Compose、Media3、Kotlin Coroutines & Serialization、Apache Commons Compress、ZXing Core、BouncyCastle 以及 SQLCipher for Android。"
+              ]
+            },
+            {
+              h: "8. 儿童隐私",
+              p: [
+                "Foldex 是通用工具应用，不会刻意收集儿童的个人信息。"
+              ]
+            },
+            {
+              h: "9. 政策更新",
+              p: [
+                "若未来版本功能或数据处理方式有变，我们将更新本页及生效日期，并在应用“关于”页面保持链接。"
+              ]
+            },
+            {
+              h: "10. 联系我们",
+              p: [
+                "如有隐私疑问，请联系 motlak：motlak93397@gmail.com。"
+              ]
+            }
+          ]
+        }
+      };
+
+      const ALIASES = {
+        "in": "id",
+        "pt-rbr": "pt-BR",
+        "pt": "pt-BR",
+        "zh-rcn": "zh-CN",
+        "zh": "zh-CN",
+        "zh-hans": "zh-CN",
+        "zh-sg": "zh-CN"
+      };
+
+      function resolveLang(raw) {
+        if (!raw) return null;
+        const clean = String(raw).trim().replace(/_/g, "-");
+        const lower = clean.toLowerCase();
+        if (ALIASES[lower]) return ALIASES[lower];
+        const exactKey = Object.keys(POLICIES).find(k => k.toLowerCase() === lower);
+        if (exactKey) return exactKey;
+        const base = lower.split("-")[0];
+        if (ALIASES[base]) return ALIASES[base];
+        const baseKey = Object.keys(POLICIES).find(k => k.toLowerCase() === base);
+        if (baseKey) return baseKey;
+        return null;
+      }
+
+      function detectInitialLang() {
+        const params = new URLSearchParams(window.location.search);
+        const queryLang = params.get("lang") || params.get("hl");
+        const fromQuery = resolveLang(queryLang);
+        if (fromQuery) return fromQuery;
+
+        if (window.location.hash) {
+          const h = window.location.hash.replace(/^#/, "").replace(/^lang=/i, "");
+          const fromHash = resolveLang(h);
+          if (fromHash) return fromHash;
+        }
+
+        const navList = navigator.languages && navigator.languages.length
+          ? navigator.languages
+          : [navigator.language || "en"];
+        for (const candidate of navList) {
+          const match = resolveLang(candidate);
+          if (match) return match;
+        }
+        return "en";
+      }
+
+      function appendFormattedText(parent, text) {
+        const tokenRe = /(motlak93397@gmail\.com|motlak\.foldex|filesDir\/diagnostics\/foldex_diag\.jsonl|foldex_secure\.db|MANAGE_EXTERNAL_STORAGE|REQUEST_INSTALL_PACKAGES|QUERY_ALL_PACKAGES|READ_EXTERNAL_STORAGE|WRITE_EXTERNAL_STORAGE|SYSTEM_ALERT_WINDOW|BIND_VPN_SERVICE|BIND_ACCESSIBILITY_SERVICE|RECORD_AUDIO|CHANGE_WIFI_MULTICAST_STATE|ACCESS_NETWORK_STATE|ACCESS_WIFI_STATE|RECEIVE_BOOT_COMPLETED|POST_NOTIFICATIONS|FOREGROUND_SERVICE|BLUETOOTH_SCAN|USE_BIOMETRIC|WAKE_LOCK|INTERNET|neverForLocation|maxSdkVersion 30|AES-256-GCM|SQLCipher 4\.22\.0|BiometricPrompt|Argon2id|1\.1\.0-play|1\.1\.0-direct|\.cfvault|\.fdxbak|\.apks|\.apk|\.vcf|USB-OTG|SMB\/SFTP\/WebDAV|Cast\/DLNA|WebView|ZXing|QR)/g;
+        let last = 0;
+        let m;
+        while ((m = tokenRe.exec(text)) !== null) {
+          if (m.index > last) {
+            parent.appendChild(document.createTextNode(text.slice(last, m.index)));
+          }
+          const span = document.createElement("span");
+          span.className = "ltr";
+          span.textContent = m[0];
+          parent.appendChild(span);
+          last = m.index + m[0].length;
+        }
+        if (last < text.length) {
+          parent.appendChild(document.createTextNode(text.slice(last)));
+        }
+      }
+
+      function render(code) {
+        const key = POLICIES[code] ? code : "en";
+        const d = POLICIES[key];
+        document.documentElement.lang = key;
+        document.documentElement.dir = d.dir;
+        document.title = d.title;
+
+        document.getElementById("langLabel").textContent = d.langLabel;
+        document.getElementById("langSelect").value = key;
+        document.getElementById("pkgBadge").textContent = PKG;
+        document.getElementById("pageTitle").textContent = d.title;
+        document.getElementById("metaDate").textContent = d.effective;
+        document.getElementById("metaDev").textContent = d.devLabel;
+
+        const contactEl = document.getElementById("metaContact");
+        contactEl.textContent = d.contactLabel + " ";
+        const link = document.createElement("a");
+        link.href = "mailto:" + EMAIL;
+        link.className = "ltr";
+        link.textContent = EMAIL;
+        contactEl.appendChild(link);
+
+        const content = document.getElementById("content");
+        content.textContent = "";
+        d.sections.forEach(sec => {
+          const el = document.createElement("section");
+          const h2 = document.createElement("h2");
+          h2.textContent = sec.h;
+          el.appendChild(h2);
+
+          if (sec.p) {
+            sec.p.forEach(line => {
+              const p = document.createElement("p");
+              appendFormattedText(p, line);
+              el.appendChild(p);
+            });
+          }
+          if (sec.li) {
+            const ul = document.createElement("ul");
+            sec.li.forEach(item => {
+              const li = document.createElement("li");
+              appendFormattedText(li, item);
+              ul.appendChild(li);
+            });
+            el.appendChild(ul);
+          }
+          content.appendChild(el);
+        });
+
+        document.getElementById("footer").textContent = d.footer + " · " + DEV;
+      }
+
+      const select = document.getElementById("langSelect");
+      select.addEventListener("change", () => {
+        const chosen = select.value;
+        render(chosen);
+        const url = new URL(window.location.href);
+        url.searchParams.set("lang", chosen);
+        window.history.replaceState(null, "", url.toString());
+      });
+
+      render(detectInitialLang());
+    })();
+  </script>
+</body>
+</html>
